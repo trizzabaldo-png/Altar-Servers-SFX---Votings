@@ -1,0 +1,3001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ministry of Altar Servers — Christmas Party &amp; Awards 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       SELF-CONTAINED LITURGICAL CHRISTMAS DESIGN SYSTEM
+       Lightweight styling using crimson (#8B1E24), warm gold (#C89D3C),
+       soft ivory (#FFFDF7), and forest green (#1E4D2B). No backdrop-filter,
+       heavy shadows, or continuous animations that stall mobile/iPad GPUs.
+       ===================================================================== */
+    :root {
+      --crimson-950: #4A0E12;
+      --crimson-900: #7A1920;
+      --crimson-800: #8B1E24;
+      --crimson-700: #A3262D;
+      --crimson-soft: rgba(139, 30, 36, 0.09);
+
+      --gold-600: #9A721E;
+      --gold-500: #C89D3C;
+      --gold-400: #D9B45A;
+      --gold-300: #F3DF9E;
+      --gold-100: #FDF6E2;
+
+      --forest-950: #0F2916;
+      --forest-900: #163A20;
+      --forest-800: #1E4D2B;
+      --forest-700: #286439;
+      --forest-soft: rgba(30, 77, 43, 0.11);
+
+      --ivory-50: #FFFDF7;
+      --ivory-100: #FAF5E8;
+      --ivory-200: #F2E8D2;
+      --white: #FFFFFF;
+
+      --ink-900: #1C1917;
+      --ink-700: #44403C;
+      --ink-500: #78716C;
+      --border-soft: rgba(200, 157, 60, 0.42);
+      --shadow-sm: 0 1px 2px rgba(74, 14, 18, 0.06);
+      --shadow-md: 0 2px 6px rgba(74, 14, 18, 0.08);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      color: var(--ink-900);
+      background-color: var(--ivory-100);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(200, 157, 60, 0.10) 0%, transparent 40%),
+        radial-gradient(circle at 88% 14%, rgba(139, 30, 36, 0.06) 0%, transparent 38%);
+      overflow-x: hidden;
+    }
+
+    .font-display {
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* Header Banner */
+    .site-header {
+      background: linear-gradient(135deg, var(--crimson-950) 0%, var(--crimson-800) 55%, var(--crimson-900) 100%);
+      color: var(--ivory-50);
+      border-bottom: 4px solid var(--gold-500);
+      box-shadow: var(--shadow-md);
+      padding: 24px 16px;
+    }
+
+    .header-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .ministry-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(74, 14, 18, 0.85);
+      border: 1px solid rgba(243, 223, 158, 0.55);
+      color: var(--gold-300);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .event-title {
+      margin: 0;
+      font-size: clamp(1.45rem, 3.8vw, 2.25rem);
+      line-height: 1.18;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .event-subtitle {
+      margin: 8px auto 0;
+      max-width: 640px;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--ivory-200);
+    }
+
+    .status-row {
+      margin-top: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    .status-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(74, 14, 18, 0.78);
+      color: var(--gold-300);
+      border: 1px solid rgba(200, 157, 60, 0.35);
+    }
+
+    .roster-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: rgba(15, 41, 22, 0.88);
+      color: var(--ivory-50);
+      border: 1px solid rgba(200, 157, 60, 0.35);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22C55E;
+      flex-shrink: 0;
+    }
+
+    /* Sticky Top Navigation */
+    .top-nav {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: var(--ivory-50);
+      border-bottom: 1px solid var(--border-soft);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-inner {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 10px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .nav-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      background: var(--ivory-200);
+      color: var(--ink-700);
+      touch-action: manipulation;
+    }
+
+    .nav-tab-btn.active {
+      background: var(--crimson-800);
+      color: var(--ivory-50);
+      border-color: var(--crimson-950);
+    }
+
+    .active-voter-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--forest-soft);
+      border: 1px solid rgba(30, 77, 43, 0.3);
+      color: var(--forest-900);
+      font-size: 12px;
+      font-weight: 700;
+      max-width: 260px;
+    }
+
+    /* Main Container */
+    .main-container {
+      flex: 1;
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 22px 16px 40px;
+    }
+
+    .stack-lg {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .stack-md {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    /* Liturgical Cards */
+    .liturgical-card {
+      background: var(--ivory-50);
+      border: 1.5px solid var(--border-soft);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    @media (min-width: 640px) {
+      .liturgical-card {
+        padding: 22px;
+      }
+    }
+
+    .step-badge-forest {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--forest-soft);
+      color: var(--forest-900);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .step-badge-crimson {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--crimson-soft);
+      color: var(--crimson-800);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .card-heading {
+      margin: 7px 0 4px;
+      font-size: clamp(1.15rem, 2.5vw, 1.38rem);
+      font-weight: 800;
+      color: var(--crimson-900);
+    }
+
+    .card-subtext {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--ink-700);
+    }
+
+    /* Form Controls */
+    .field-label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-900);
+      margin-bottom: 6px;
+    }
+
+    .form-input, .form-select {
+      width: 100%;
+      padding: 11px 13px;
+      border-radius: 12px;
+      border: 1.5px solid rgba(200, 157, 60, 0.55);
+      background: var(--white);
+      color: var(--ink-900);
+      font-family: inherit;
+      font-size: 14px;
+      outline: none;
+    }
+
+    .form-input::placeholder {
+      color: var(--ink-500);
+    }
+
+    .form-input:focus, .form-select:focus {
+      border-color: var(--crimson-800);
+    }
+
+    .grid-12 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .grid-12 {
+        grid-template-columns: repeat(12, minmax(0, 1fr));
+        align-items: end;
+      }
+      .col-sm-2 { grid-column: span 2; }
+      .col-sm-3 { grid-column: span 3; }
+      .col-sm-4 { grid-column: span 4; }
+      .col-sm-5 { grid-column: span 5; }
+      .col-sm-6 { grid-column: span 6; }
+      .col-sm-7 { grid-column: span 7; }
+      .col-sm-8 { grid-column: span 8; }
+      .col-sm-9 { grid-column: span 9; }
+      .col-sm-12 { grid-column: span 12; }
+    }
+
+    /* Buttons */
+    .btn-forest {
+      width: 100%;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: 1px solid var(--forest-950);
+      background: var(--forest-800);
+      color: var(--ivory-50);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-forest:hover {
+      background: var(--forest-900);
+    }
+
+    .btn-crimson {
+      padding: 11px 18px;
+      border-radius: 12px;
+      border: 1px solid rgba(243, 223, 158, 0.55);
+      background: linear-gradient(135deg, var(--crimson-900), var(--crimson-800));
+      color: var(--gold-300);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-crimson:hover {
+      background: linear-gradient(135deg, var(--crimson-800), var(--crimson-700));
+    }
+
+    .btn-secondary-light {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(28, 25, 23, 0.18);
+      background: var(--white);
+      color: var(--crimson-800);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .btn-secondary-light:hover {
+      background: var(--ivory-200);
+    }
+
+    /* Signed-In Voter Banner */
+    .signedin-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: var(--forest-soft);
+      border: 1.5px solid rgba(30, 77, 43, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .signedin-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+
+    .signedin-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 2px solid var(--gold-500);
+      background: var(--crimson-950);
+      flex-shrink: 0;
+    }
+
+    .signedin-tag {
+      margin: 0;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--forest-900);
+    }
+
+    .signedin-name {
+      margin: 2px 0 0;
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--forest-950);
+    }
+
+    /* Post-Vote Ballot Summary & Status Panel */
+    .summary-panel {
+      border: 2px solid var(--gold-500);
+      background: var(--ivory-50);
+      border-radius: 18px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .summary-header-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-soft);
+    }
+
+    .status-badge-submitted {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--forest-800);
+      color: var(--gold-300);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .status-badge-draft {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--gold-100);
+      color: var(--crimson-900);
+      border: 1px solid var(--gold-500);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .summary-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    @media (min-width: 640px) {
+      .summary-meta-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    .summary-stat-box {
+      background: var(--white);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 10px 12px;
+    }
+
+    .summary-stat-label {
+      display: block;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-500);
+    }
+
+    .summary-stat-value {
+      display: block;
+      margin-top: 3px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--crimson-900);
+      word-break: break-word;
+    }
+
+    .summary-picks-list {
+      background: var(--white);
+      border: 1px solid var(--border-soft);
+      border-radius: 14px;
+      padding: 8px 14px;
+    }
+
+    .summary-pick-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(200, 157, 60, 0.18);
+      font-size: 12.5px;
+    }
+
+    .summary-pick-item:last-child {
+      border-bottom: none;
+    }
+
+    /* Section Jump Header & Part Banners */
+    .section-top-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 0 2px;
+    }
+
+    .jump-pills {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .jump-pill-crimson {
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--crimson-900);
+      color: var(--gold-300);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .jump-pill-forest {
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--forest-900);
+      color: var(--gold-300);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .count-pill {
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--ivory-200);
+      color: var(--ink-700);
+      border: 1px solid var(--border-soft);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .part-banner-major {
+      scroll-margin-top: 68px;
+      background: linear-gradient(90deg, var(--crimson-900), var(--crimson-800));
+      color: var(--ivory-50);
+      border-radius: 16px;
+      padding: 13px 18px;
+      border: 1.5px solid var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .part-banner-fun {
+      scroll-margin-top: 68px;
+      background: linear-gradient(90deg, var(--forest-900), var(--forest-800));
+      color: var(--ivory-50);
+      border-radius: 16px;
+      padding: 13px 18px;
+      border: 1.5px solid var(--gold-400);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    .nominee-thumb {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 1.5px solid var(--gold-500);
+      background: var(--crimson-950);
+      flex-shrink: 0;
+    }
+
+    .selected-pick-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 12px;
+      margin-top: 10px;
+      border-radius: 12px;
+      background: var(--forest-soft);
+      border: 1px solid rgba(30, 77, 43, 0.35);
+    }
+
+    /* Sticky Bottom Progress & Submit Bar */
+    .sticky-submit-bar {
+      position: sticky;
+      bottom: 10px;
+      z-index: 20;
+      background: var(--ivory-50);
+      border: 2px solid var(--gold-500);
+      border-radius: 16px;
+      padding: 13px 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .sticky-submit-bar {
+        flex-direction: row;
+        padding: 15px 20px;
+      }
+    }
+
+    .progress-pill-badge {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: var(--crimson-900);
+      color: var(--gold-300);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .progress-pill-badge.complete {
+      background: var(--forest-800);
+      color: var(--gold-300);
+    }
+
+    /* Admin Dashboard */
+    .admin-banner {
+      background: linear-gradient(120deg, var(--crimson-900), var(--forest-900));
+      color: var(--ivory-50);
+      border-radius: 18px;
+      padding: 18px 20px;
+      border: 1.5px solid var(--gold-400);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .admin-subtabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      border-bottom: 1px solid var(--border-soft);
+      padding-bottom: 10px;
+    }
+
+    .admin-subtab-btn {
+      padding: 9px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border-soft);
+      background: var(--ivory-200);
+      color: var(--ink-700);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    .admin-subtab-btn.active {
+      background: var(--crimson-900);
+      color: var(--ivory-50);
+      border-color: var(--crimson-950);
+    }
+
+    .roster-cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .roster-cards-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .roster-member-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      background: var(--white);
+      padding: 11px 12px;
+      border-radius: 14px;
+      border: 1px solid var(--border-soft);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 9px;
+      background: var(--ivory-200);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill-leader {
+      height: 100%;
+      border-radius: 999px;
+      background: linear-gradient(90deg, var(--crimson-900), var(--gold-500));
+    }
+
+    .progress-fill-normal {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--forest-700);
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--crimson-950);
+      color: var(--ivory-200);
+      border-top: 2px solid rgba(200, 157, 60, 0.45);
+      text-align: center;
+      padding: 16px;
+      font-size: 12px;
+      margin-top: auto;
+    }
+
+    /* Toast & Modal */
+    .toast-banner {
+      position: fixed;
+      top: 14px;
+      right: 14px;
+      z-index: 60;
+      max-width: 360px;
+      padding: 11px 15px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: rgba(28, 25, 23, 0.58);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-box {
+      background: var(--ivory-50);
+      border: 2px solid var(--gold-500);
+      border-radius: 18px;
+      max-width: 420px;
+      width: 100%;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Toast Banner -->
+  <div id="toast-container" class="hidden" role="status" aria-live="polite"></div>
+
+  <!-- Custom Confirm Modal -->
+  <div id="confirm-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="confirm-modal-title">
+    <div class="modal-box">
+      <h3 id="confirm-modal-title" class="font-display" style="margin:0 0 8px;font-size:18px;font-weight:800;color:var(--crimson-900);">Confirm Action</h3>
+      <p id="confirm-modal-message" style="margin:0 0 18px;font-size:13px;line-height:1.5;color:var(--ink-700);"></p>
+      <div style="display:flex;justify-content:flex-end;gap:10px;">
+        <button id="confirm-cancel-btn" type="button" class="btn-secondary-light" style="padding:9px 15px;">Cancel</button>
+        <button id="confirm-ok-btn" type="button" class="btn-crimson" style="padding:9px 17px;">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Festive Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="ministry-pill">
+        <span>✝</span>
+        <span id="header-ministry-label">Diocese of Marbel • Saint Francis Xavier Parish</span>
+      </div>
+      <h1 id="header-event-title" class="font-display event-title">
+        Ministry of Altar Servers — Christmas Party &amp; Awards 2026
+      </h1>
+      <p id="header-subtitle" class="event-subtitle">
+        Malapatan, Sarangani Province • Cast your official ballot to honor our brothers and sisters at the altar this year!
+      </p>
+      <div class="status-row">
+        <div class="status-chip">
+          <span id="connection-dot" class="status-dot"></span>
+          <span id="connection-status-text">Local &amp; Session Ready</span>
+        </div>
+        <div id="header-roster-badge" class="roster-chip">
+          <span>📋</span>
+          <span>128 Official Servers</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation Switcher -->
+  <nav class="top-nav" aria-label="Primary Navigation">
+    <div class="nav-inner">
+      <div class="nav-tabs">
+        <button id="tab-vote-btn" type="button" class="nav-tab-btn active">
+          <span>🗳️</span>
+          <span>Voting Ballot</span>
+        </button>
+        <button id="tab-admin-btn" type="button" class="nav-tab-btn">
+          <span>🔐</span>
+          <span>Admin &amp; Results</span>
+        </button>
+      </div>
+      <div id="active-voter-badge" class="active-voter-pill hidden">
+        <span>👤</span>
+        <span id="active-voter-name-display" style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-container">
+
+    <!-- ========================================== -->
+    <!-- VIEW 1: VOTER BALLOT SECTION               -->
+    <!-- ========================================== -->
+    <section id="view-vote" class="stack-lg">
+
+      <!-- Step 1: Voter Identification Card -->
+      <div class="liturgical-card">
+        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px;">
+          <div>
+            <span class="step-badge-forest">Step 1 • Official Roster Sign-In</span>
+            <h2 class="font-display card-heading">Sign In to Your Ballot</h2>
+            <p class="card-subtext">Voting is strictly based on the official 128-server roster. Select your name below (one official ballot per server).</p>
+          </div>
+          <span style="font-size:24px;" aria-hidden="true">🕯️</span>
+        </div>
+
+        <div id="voter-signin-controls" class="stack-md" style="margin-top:14px;">
+          <div class="grid-12">
+            <div class="col-sm-4">
+              <label for="voter-jump-filter" class="field-label">Jump to Name</label>
+              <input type="text" id="voter-jump-filter" placeholder="Type to filter dropdown..." class="form-input" autocomplete="off" />
+            </div>
+            <div class="col-sm-5">
+              <label for="voter-roster-select" class="field-label">Official Server (<span id="voter-roster-count">128</span>)</label>
+              <select id="voter-roster-select" class="form-select">
+                <option value="">-- Select your name from the 128 roster --</option>
+              </select>
+            </div>
+            <div class="col-sm-3">
+              <button id="confirm-voter-btn" type="button" class="btn-forest">Confirm Voter</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Signed-in Confirmation Banner -->
+        <div id="voter-signedin-banner" class="signedin-box hidden">
+          <div class="signedin-left">
+            <img id="signedin-voter-avatar" src="" alt="" class="signedin-avatar" />
+            <div style="min-width:0;">
+              <p class="signedin-tag">Signed In As Official Voter</p>
+              <p id="signedin-voter-label" class="font-display signedin-name"></p>
+            </div>
+          </div>
+          <button id="change-voter-btn" type="button" class="btn-secondary-light">Switch Server</button>
+        </div>
+      </div>
+
+      <!-- Post-Vote Ballot Summary & Status Panel (Shown right after submitting or when viewing an already-submitted voter) -->
+      <div id="post-vote-summary-panel" class="summary-panel hidden" aria-live="polite">
+        <div class="summary-header-row">
+          <div>
+            <span class="step-badge-forest">Ballot Summary &amp; Status</span>
+            <h2 id="summary-panel-heading" class="font-display card-heading" style="margin-top:6px;">Official Ballot Summary</h2>
+            <p id="summary-panel-subtext" class="card-subtext">Review your recorded picks and current voting status below.</p>
+          </div>
+          <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+            <span id="summary-status-badge" class="status-badge-submitted">✓ Submitted / Locked</span>
+            <button id="jump-live-results-btn" type="button" class="btn-secondary-light">📊 View Live Results</button>
+          </div>
+        </div>
+
+        <div class="summary-meta-grid">
+          <div class="summary-stat-box">
+            <span class="summary-stat-label">Voter Name</span>
+            <span id="summary-meta-voter" class="summary-stat-value">—</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="summary-stat-label">Ballot Status</span>
+            <span id="summary-meta-status" class="summary-stat-value">—</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="summary-stat-label">Categories Answered</span>
+            <span id="summary-meta-answered" class="summary-stat-value">0 / 21</span>
+          </div>
+          <div class="summary-stat-box">
+            <span class="summary-stat-label">Recorded Timestamp</span>
+            <span id="summary-meta-time" class="summary-stat-value">—</span>
+          </div>
+        </div>
+
+        <div id="summary-picks-list" class="summary-picks-list"></div>
+      </div>
+
+      <!-- Step 2: 21 Award Categories Ballot Form -->
+      <form id="ballot-form" class="stack-lg">
+        <div class="section-top-bar">
+          <div>
+            <span class="step-badge-crimson">Step 2 • 21 Award Categories</span>
+            <h2 class="font-display card-heading">Cast Your Nominations</h2>
+          </div>
+          <div class="jump-pills">
+            <a href="#section-major-awards" class="jump-pill-crimson">Part I: Major (9)</a>
+            <a href="#section-fun-awards" class="jump-pill-forest">Part II: Fun (12)</a>
+            <span id="category-count-pill" class="count-pill">21 Categories</span>
+          </div>
+        </div>
+
+        <!-- Lightweight Category Cards Container -->
+        <div id="ballot-categories-container" class="stack-lg"></div>
+
+        <!-- Sticky Bottom Progress & Submit Bar -->
+        <div class="sticky-submit-bar">
+          <div style="width:100%;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <h3 class="font-display" style="margin:0;font-size:15px;font-weight:800;color:var(--crimson-900);">Ballot Progress</h3>
+              <span id="ballot-progress-pill" class="progress-pill-badge">0 of 21 Answered</span>
+              <span id="ballot-draft-status-label" class="status-badge-draft" style="padding:3px 9px;font-size:10px;">Draft</span>
+            </div>
+            <p style="margin:4px 0 0;font-size:12px;color:var(--ink-700);">
+              Select an official server from the roster for each category, then submit your ballot.
+            </p>
+          </div>
+          <button id="submit-ballot-btn" type="submit" class="btn-crimson" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;white-space:nowrap;">
+            <span>🎄</span>
+            <span>Submit Official Votes</span>
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- VIEW 2: ADMIN & LIVE RESULTS SECTION       -->
+    <!-- ========================================== -->
+    <section id="view-admin" class="stack-lg hidden">
+
+      <!-- PIN Lock Screen -->
+      <div id="admin-lock-screen" class="liturgical-card" style="max-width:440px;margin:0 auto;text-align:center;">
+        <div style="width:52px;height:52px;margin:0 auto 12px;border-radius:14px;background:var(--crimson-900);color:var(--gold-300);display:flex;align-items:center;justify-content:center;font-size:22px;">
+          🔐
+        </div>
+        <h2 class="font-display" style="margin:0 0 6px;font-size:20px;font-weight:800;color:var(--crimson-900);">Admin &amp; Results Gate</h2>
+        <p class="card-subtext" style="margin-bottom:16px;">
+          Enter Admin PIN (default <strong>2026</strong>) to manage categories, roster &amp; portraits, voter turnout, PIN settings, and live results.
+        </p>
+        <div class="stack-md">
+          <input type="password" id="admin-pin-input" maxlength="12" placeholder="Enter PIN (Default: 2026)" class="form-input" style="text-align:center;letter-spacing:0.2em;font-weight:800;font-size:16px;" />
+          <button id="unlock-admin-btn" type="button" class="btn-crimson" style="width:100%;">Unlock Dashboard</button>
+        </div>
+      </div>
+
+      <!-- Unlocked Admin Dashboard -->
+      <div id="admin-dashboard-content" class="stack-lg hidden">
+        <div class="admin-banner">
+          <div>
+            <span style="font-size:11px;font-weight:800;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold-300);">
+              Live Election Monitor • Saint Francis Xavier Parish
+            </span>
+            <h2 class="font-display" style="margin:4px 0;font-size:21px;font-weight:800;color:var(--white);">
+              Christmas Awards Control Center
+            </h2>
+            <p style="margin:0;font-size:12px;color:var(--ivory-200);">
+              Submitted Ballots: <strong id="total-ballots-count" style="color:var(--gold-300);font-size:14px;">0</strong> / <span id="admin-roster-total-label">128</span> Official Servers
+            </p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            <button id="export-csv-btn" type="button" class="btn-secondary-light">⬇️ Export CSV</button>
+            <button id="export-json-btn" type="button" class="btn-secondary-light">⬇️ Export JSON</button>
+            <button id="export-results-btn" type="button" style="padding:9px 13px;border-radius:10px;border:none;background:var(--gold-500);color:var(--crimson-950);font-weight:800;font-size:12px;cursor:pointer;">
+              📋 Copy Winners
+            </button>
+            <button id="lock-admin-btn" type="button" style="padding:9px 13px;border-radius:10px;border:1px solid rgba(243,223,158,0.45);background:rgba(74,14,18,0.75);color:var(--ivory-50);font-weight:700;font-size:12px;cursor:pointer;">
+              Lock
+            </button>
+          </div>
+        </div>
+
+        <!-- Admin Sub-Tabs -->
+        <div class="admin-subtabs">
+          <button type="button" data-admin-subtab="results" class="admin-subtab-btn active">📊 Live Results</button>
+          <button type="button" data-admin-subtab="roster" class="admin-subtab-btn">👥 Roster &amp; Portraits (128)</button>
+          <button type="button" data-admin-subtab="categories" class="admin-subtab-btn">🏆 Categories (21)</button>
+          <button type="button" data-admin-subtab="voters" class="admin-subtab-btn">🧾 Turnout &amp; Ballots</button>
+        </div>
+
+        <!-- Sub-Tab 1: Live Results -->
+        <div id="admin-sub-results" class="stack-md"></div>
+
+        <!-- Sub-Tab 2: Roster, Portraits & PIN -->
+        <div id="admin-sub-roster" class="stack-lg hidden">
+          <div class="liturgical-card">
+            <h3 class="font-display" style="margin:0 0 4px;font-size:16px;font-weight:800;color:var(--crimson-900);">Event Header &amp; Admin PIN Settings</h3>
+            <p class="card-subtext" style="margin-bottom:14px;">Update parish/event titles or change the Admin PIN (current default is 2026).</p>
+            <div class="grid-12">
+              <div class="col-sm-6">
+                <label for="edit-ministry-name" class="field-label">Parish / Diocese Label</label>
+                <input type="text" id="edit-ministry-name" class="form-input" />
+              </div>
+              <div class="col-sm-6">
+                <label for="edit-event-title" class="field-label">Event Title</label>
+                <input type="text" id="edit-event-title" class="form-input" />
+              </div>
+              <div class="col-sm-8">
+                <label for="edit-event-subtitle" class="field-label">Location / Welcome Subtitle</label>
+                <input type="text" id="edit-event-subtitle" class="form-input" />
+              </div>
+              <div class="col-sm-4">
+                <label for="edit-admin-pin" class="field-label">Admin PIN</label>
+                <input type="text" id="edit-admin-pin" maxlength="12" placeholder="2026" class="form-input" />
+              </div>
+            </div>
+            <div style="margin-top:12px;display:flex;justify-content:flex-end;">
+              <button id="save-branding-btn" type="button" class="btn-crimson">Save Settings</button>
+            </div>
+          </div>
+
+          <div class="liturgical-card stack-md">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
+              <div>
+                <h3 class="font-display" style="margin:0;font-size:16px;font-weight:800;color:var(--crimson-900);">Official 128-Server Roster &amp; Portraits</h3>
+                <p class="card-subtext" style="margin-top:2px;">Search servers, upload compressed 160×160 portraits, or add/remove servers.</p>
+              </div>
+              <div style="display:flex;flex-wrap:wrap;align-items:center;gap:8px;">
+                <button id="sync-official-roster-btn" type="button" class="btn-forest" style="width:auto;padding:7px 12px;font-size:12px;">
+                  ↺ Sync 128 Roster
+                </button>
+                <span id="roster-count-badge" class="count-pill">128 Servers</span>
+              </div>
+            </div>
+
+            <!-- Add Server Row -->
+            <div style="background:var(--white);border:1px solid var(--border-soft);border-radius:14px;padding:12px;" class="stack-md">
+              <div class="grid-12">
+                <div class="col-sm-6">
+                  <input type="text" id="new-server-name" placeholder="LASTNAME, FIRST NAME M." class="form-input" />
+                </div>
+                <div class="col-sm-3">
+                  <label for="new-server-photo-file" class="btn-secondary-light" style="display:block;text-align:center;padding:11px 10px;">
+                    📷 <span id="new-photo-file-label">Portrait</span>
+                  </label>
+                  <input type="file" id="new-server-photo-file" accept="image/*" class="hidden" />
+                </div>
+                <div class="col-sm-3">
+                  <button id="add-server-btn" type="button" class="btn-forest">+ Add Server</button>
+                </div>
+              </div>
+              <div id="new-server-preview-wrap" class="hidden" style="display:flex;align-items:center;gap:8px;font-size:12px;font-weight:700;color:var(--forest-900);">
+                <img id="new-server-preview-img" src="" alt="Preview" style="width:32px;height:32px;border-radius:50%;object-fit:cover;object-position:top;border:1.5px solid var(--gold-500);" />
+                <span>Compressed 160×160 portrait ready</span>
+                <button type="button" id="clear-new-photo-btn" class="btn-secondary-light" style="padding:4px 8px;">Clear</button>
+              </div>
+            </div>
+
+            <!-- Roster Search -->
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;background:var(--white);padding:9px 12px;border-radius:12px;border:1px solid var(--border-soft);">
+              <div style="display:flex;align-items:center;gap:8px;flex:1;min-width:190px;">
+                <span>🔍</span>
+                <input type="text" id="admin-roster-search" placeholder="Search roster..." class="form-input" style="border:none;padding:4px 6px;" />
+              </div>
+              <span id="admin-roster-filter-info" style="font-size:12px;font-weight:700;color:var(--ink-500);">Showing first 20 of 128</span>
+            </div>
+
+            <input type="file" id="update-existing-photo-file" accept="image/*" class="hidden" />
+            <div id="admin-roster-list" class="roster-cards-grid"></div>
+          </div>
+        </div>
+
+        <!-- Sub-Tab 3: Categories Editor -->
+        <div id="admin-sub-categories" class="stack-lg hidden">
+          <div class="liturgical-card">
+            <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px;">
+              <h3 class="font-display" style="margin:0;font-size:16px;font-weight:800;color:var(--crimson-900);">Add New Award Category</h3>
+              <div style="display:flex;flex-wrap:wrap;gap:8px;">
+                <button id="save-all-categories-btn" type="button" class="btn-forest" style="width:auto;padding:7px 14px;font-size:12px;">
+                  💾 Save All Categories
+                </button>
+                <button id="restore-default-cats-btn" type="button" class="btn-secondary-light">
+                  ↺ Restore Default 21
+                </button>
+              </div>
+            </div>
+            <div class="grid-12">
+              <div class="col-sm-2">
+                <input type="text" id="new-cat-icon" maxlength="4" value="🏅" placeholder="Icon" class="form-input" style="text-align:center;" />
+              </div>
+              <div class="col-sm-4">
+                <input type="text" id="new-cat-title" placeholder="Award Name / Title" class="form-input" />
+              </div>
+              <div class="col-sm-3">
+                <select id="new-cat-group" class="form-select">
+                  <option value="major">Part I: Major &amp; Service</option>
+                  <option value="fun">Part II: Fun &amp; Lighthearted</option>
+                </select>
+              </div>
+              <div class="col-sm-3">
+                <button id="add-category-btn" type="button" class="btn-crimson" style="width:100%;">+ Add Award</button>
+              </div>
+              <div class="col-sm-12">
+                <input type="text" id="new-cat-desc" placeholder="Award description" class="form-input" />
+              </div>
+            </div>
+          </div>
+
+          <div id="admin-categories-editor" class="stack-md"></div>
+        </div>
+
+        <!-- Sub-Tab 4: Turnout & Ballots -->
+        <div id="admin-sub-voters" class="liturgical-card hidden stack-md">
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;">
+            <div>
+              <h3 class="font-display" style="margin:0;font-size:16px;font-weight:800;color:var(--crimson-900);">Voter Turnout Across 128 Servers</h3>
+              <p id="turnout-summary-text" class="card-subtext">0 of 128 official servers have submitted a ballot.</p>
+            </div>
+            <button id="reset-all-votes-btn" type="button" class="btn-secondary-light" style="color:var(--crimson-800);border-color:rgba(139,30,36,0.35);">
+              ⚠️ Reset All Ballots
+            </button>
+          </div>
+          <div id="admin-voter-log-list" class="roster-cards-grid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p style="margin:0;font-weight:700;color:var(--gold-300);">✝ Diocese of Marbel • Saint Francis Xavier Parish (Malapatan, Sarangani Province)</p>
+    <p style="margin:4px 0 0;font-size:11px;color:var(--ivory-200);">Ministry of Altar Servers — Christmas Party &amp; Awards 2026 • "Serve the Lord with gladness."</p>
+  </footer>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, setDoc, deleteDoc, onSnapshot, collection } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    const DEFAULT_MINISTRY_NAME = "Diocese of Marbel • Saint Francis Xavier Parish";
+    const DEFAULT_EVENT_TITLE = "Ministry of Altar Servers — Christmas Party & Awards 2026";
+    const DEFAULT_EVENT_SUBTITLE = "Malapatan, Sarangani Province • Cast your official ballot to honor our brothers and sisters at the altar this year!";
+    const DEFAULT_PIN = "2026";
+
+    const OFFICIAL_ROSTER_NAMES = [
+      "ABASTER, JAY CYRUS, M.",
+      "ACEBEROS, JHOVANY O.",
+      "ACHAS, JANICE MERIDA",
+      "ACOMPAÑADO, STEVEN JR.",
+      "ADOL, MAELANIE T.",
+      "ALBA, MC ALFE",
+      "ALESNA, ANGELIE",
+      "ALLER, LEANDRO JR. E.",
+      "ALQUENO, SHEILA B.",
+      "ALQUENO, SHEILLO",
+      "APILAN, REX KYLLE",
+      "APOLO, RACEL",
+      "ARINGOY, REYZL, V",
+      "ASENTISTA, JELIAN B.",
+      "BACIO, GAIL LORRAINE",
+      "BAHUNSUA, KRISTEL MARIE D.",
+      "BAISAC, FAULYNN MAE M.",
+      "BALDO, TRIZZA KEY M.",
+      "BALOLONG, JANINE M.",
+      "BELARMINO, KYLIE CASSANDRA A.",
+      "BENDULO, IANNA KATE M.",
+      "BENI, ROWENA",
+      "BINATON, AISHA, C.",
+      "BITON, NORMAN G.",
+      "BORINAGA, VANESSA ELYZA P.",
+      "BRUNO, IVAN",
+      "BRUNO, ULYSSES E.",
+      "BUCANI, CARL PAUL E.",
+      "BUCANI, DAVID",
+      "BUCANI, MARK DEO E.",
+      "BUSA, ALLYSSA HEART S.",
+      "BUSGANO, JOY PEBE M.",
+      "CABAHUG, REYLAN L.",
+      "CABASAG, ANGELICA H.",
+      "CABASAG, JESSICA H.",
+      "CABILIN, CHEYNE MARK",
+      "CAGANDE, GIEROLD DAVE, B.",
+      "CAÑADA, CEVRIAN BRENT",
+      "CANUBAS, MAE JADE PRINCESS V.",
+      "CASINAY, SARAH JANE",
+      "CASTILLANO, VEATRIX PRINCESS",
+      "CELOCIA, STEPHANIE NICOLE",
+      "CONSTANTINO, HANNAH MHYKAELLA",
+      "CORTEZ, JAMES ANTHONY P.",
+      "DARONDOS, HEZEKIA JANINE",
+      "DARONDOS, NEIHL",
+      "DEL MONTE, CHEERYLL B.",
+      "DELOS SANTOS, LAWRENCE O.",
+      "DIASANA, NORLAN JOHN N.",
+      "DIODINA, DIVINE GRACE M.",
+      "DUGA, MEKYLE, M",
+      "ELIZALDE, JECIEL G.",
+      "ESCOBAL, RASHA MAE",
+      "ESCOL, JENNIFER J.",
+      "EWICAN, KYLIE FAITH T.",
+      "FEBRADA, KRISHA GRACE M.",
+      "FLORES, DANICA B.",
+      "FONTANILLA, JUROSS ERNEST A.",
+      "GINO, ALTHEA YOLLYMIE CEREKHIT F.",
+      "GUIÑETA, JOHN MICHAELANGELO RAPHAEL M.",
+      "HINDANG, AMIEL BRYLLE A.",
+      "JAMAGO, AJ ALLAN M.",
+      "JONIA, MEAGAN LOIS R.",
+      "JUNAS, JOVANNIE MARKGIL, A.",
+      "LAGUDA, LANCE",
+      "LAGUDA, RIZ JOECHILLE",
+      "LAPERA, MERRY CRIS, R.",
+      "LAPIZ, KATHERINE JOY C.",
+      "LAPUS, KIRK JAMES V.",
+      "LATORRE, ALYSSA CARMELLA O.",
+      "LERIOS, NICOLE B.",
+      "LIMPANGOG, MARGARETH",
+      "LLANOS, RONALD JAY T.",
+      "LOPEZ, JAMIELYN P.",
+      "LUCHAVEZ, MARK GIL N.",
+      "MANGAS, CHESKA KATE A.",
+      "MANGUILIMOTAN, JERALD P.",
+      "MANRIQUEZ, CRISTEL JANE D.",
+      "MARABILES, IVAN REY C.",
+      "MARAMBA, ROCKIE FRANZEL Z.",
+      "MARCELLANA, HONEY YURI C.",
+      "MARIANO, MARK VINCENT P.",
+      "MERIDA, ARYANA P.",
+      "MONTECILLANOS, TAHANON S.",
+      "MORALES, JOHNDER",
+      "MUAÑA, PRINCESS",
+      "NEMENIO, HEART CHISKAYE",
+      "NERVIES, CHRISTIAN",
+      "NINGASCA, JACKSON S.",
+      "NINGASCA, QUEEN ROSE C.",
+      "NUPAT, JOHN DARYL G.",
+      "ORTIZANO, ANGEL MAE R.",
+      "ORTIZANO, JELBERT",
+      "ORTIZANO, LEONILO",
+      "PABIA, ANDREA C.",
+      "PACALDO, MICHAEL A.",
+      "PAELDIN, KYLA SAMANTHA L.",
+      "PAMA, MYKA JEWEL MICHE N.",
+      "PAMA, SELENA CHARICE N.",
+      "PITLO, JOEFINA C.",
+      "POLLOSO, HONNEY BHEBS",
+      "PORMENTO, SHIRLEY",
+      "PRADO, RHEA GEN, P.",
+      "QUILO QUILO, LORELIE",
+      "RABAGO, CELIRINO",
+      "REGIDOR, MARNEE ANGELINE",
+      "REGIDOR, WYNNZ MARRIONNE L.",
+      "RIAS, PRESCIOUS, E.",
+      "RODRIGO, JOHANN CARL, A.",
+      "SABANATE, ROLAND R.",
+      "SALJAY, LOUIEJHAY, S.",
+      "SALOMON, ANGEL JOY, B.",
+      "SAMSAMAN, DANIELLA, R",
+      "SARATAN, JUANNA MARIE",
+      "SARATAN, JULES DAVID C.",
+      "SARBIDA, CRYSTAL, C.",
+      "SARBIDA, FRANCIS JOHN N.",
+      "SARBIDA, JHODS, N.",
+      "SARBIDA, JUVELIZA LYNEBETH",
+      "SAYOMAC, MARY KATE, C.",
+      "SINDAY, VIL MILES",
+      "SUMBO, JULIA",
+      "TAJORES, DOMINIC",
+      "TRIPOLI, JOHN DENVER, A.",
+      "ULVINAR, LEIGHNAD ENREE O.",
+      "UY, GEOREX",
+      "VILLADARES, NIKKI GIL C.",
+      "VILLAMOR, ALEA MAE S."
+    ];
+
+    const DEFAULT_ROSTER = OFFICIAL_ROSTER_NAMES.map((name) => ({ name, photo: "" }));
+
+    const DEFAULT_CATEGORIES = [
+      // Part I: Major & Service Awards (9)
+      { id: "altar-server-year", group: "major", title: "Altar Server of the Year", description: "Overall role model in attitude, attendance, Saturday cleaning, and obedience.", icon: "🏆", nominees: [] },
+      { id: "exemplar-reverence", group: "major", title: "Exemplar of Reverence & Decorum", description: "Highest honor for solemn dignity, sacred decorum, and deep devotion at liturgy.", icon: "🕯️", nominees: [] },
+      { id: "mr-ms-punctuality", group: "major", title: 'Mr./Ms. Punctuality ("Early Bird sa Sacristy")', description: "Arrives early before Mass, already vested and ready to assist ahead of others.", icon: "⏰", nominees: [] },
+      { id: "on-call-savior", group: "major", title: 'The "On-Call" Savior Award', description: "Steps up reliably when someone is absent or takes on extra Masses during busy seasons.", icon: "🦸", nominees: [] },
+      { id: "liturgical-grace", group: "major", title: "Master of Liturgical Grace", description: "Solemn and dignified genuflections, bowing, hand posture, and altar focus.", icon: "🙏", nominees: [] },
+      { id: "cleanliness-maintenance", group: "major", title: "Cleanliness & Maintenance Award", description: "Faithful in Saturday cleaning, organizing vestments/vessels, and keeping the sacristy spotless.", icon: "✨", nominees: [] },
+      { id: "rookie-of-the-year", group: "major", title: "Rookie of the Year", description: "New server this year who learned quickly and showed strong dedication from the start.", icon: "🌱", nominees: [] },
+      { id: "kuya-ate-mentor", group: "major", title: 'The "Kuya/Ate" Mentor Award', description: "Senior server who patiently guides younger/newer servers like a true older sibling.", icon: "🤝", nominees: [] },
+      { id: "best-in-sutana", group: "major", title: "Best in Sutana / Best Dressed", description: "Alb or cassock always crisp, white, ironed, and paired with clean shoes.", icon: "👔", nominees: [] },
+
+      // Part II: Fun & Lighthearted Awards (12)
+      { id: "best-poker-face", group: "fun", title: 'Best in "Poker Face" (Calm Under Pressure Award)', description: "Stays composed when thurible smoke is heavy, a candle blows out, or something drops mid-Mass.", icon: "😐", nominees: [] },
+      { id: "thurifer-supreme", group: "fun", title: "The Thurifer Supreme (Master of the Incense)", description: "Handles the thurible like a pro or produces impressive clouds of incense.", icon: "💨", nominees: [] },
+      { id: "gutom-banal-pa-rin", group: "fun", title: 'Best in "Gutom na pero Banal pa rin" Award', description: "Faithfully serves back-to-back Sunday Masses on an empty stomach without complaining.", icon: "🥐", nominees: [] },
+      { id: "time-management-master", group: "fun", title: '"Time Management Master" Award', description: "Balances heavy school or work schedules with zero missed duties.", icon: "📅", nominees: [] },
+      { id: "mr-ms-congeniality", group: "fun", title: "Mr./Ms. Congeniality (Sacristy Sunshine)", description: "Brings good vibes, lifts spirits before and after Mass, and keeps everyone bonded.", icon: "☀️", nominees: [] },
+      { id: "sacristy-visual-male", group: "fun", title: "Sacristy Visual of the Year (Male)", description: "Clean, standout visual presence among male altar servers.", icon: "🌟", nominees: [] },
+      { id: "sacristy-visual-female", group: "fun", title: "Sacristy Visual of the Year (Female)", description: "Clean, standout visual grace among female altar servers.", icon: "✨", nominees: [] },
+      { id: "main-character-sanctuary", group: "fun", title: "Main Character sa Sanctuary", description: "Visuals naturally stand out every time they walk down the aisle.", icon: "🎬", nominees: [] },
+      { id: "master-of-the-bell", group: "fun", title: "Master of the Bell (Best in Kring-Kring)", description: "Ringing the altar bells during consecration with strong rhythm or volume.", icon: "🔔", nominees: [] },
+      { id: "chief-chika-officer", group: "fun", title: "Chief Chika Officer (Sacristy Marites Award)", description: "Knows schedule updates and ministry news before the group chat even sees it.", icon: "📢", nominees: [] },
+      { id: "small-but-terrible", group: "fun", title: "Small But Terrible Award", description: "Small in stature yet handles the processional cross, incense, or missal with big spirit.", icon: "🔥", nominees: [] },
+      { id: "anghelito-anghelita", group: "fun", title: "Anghelito / Anghelita of the Ministry", description: "Sweet, classic cherubic presence straight out of a sacred painting.", icon: "😇", nominees: [] }
+    ];
+
+    const STORAGE_KEYS = {
+      config: "sfx_malapatan_2026_config_v1",
+      ballots: "sfx_malapatan_2026_ballots_v1"
+    };
+
+    const appId = typeof __app_id !== "undefined" ? __app_id : "default-app-id";
+
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let activeVoterName = "";
+    let isAdminUnlocked = false;
+    let lastBallotStructureKey = "";
+    let lastAdminRenderKey = "";
+
+    let adminRosterSearchTerm = "";
+    let adminRosterShowAll = false;
+    const ADMIN_ROSTER_PAGE_SIZE = 20;
+
+    let configState = {
+      ministryName: DEFAULT_MINISTRY_NAME,
+      eventTitle: DEFAULT_EVENT_TITLE,
+      eventSubtitle: DEFAULT_EVENT_SUBTITLE,
+      adminPin: DEFAULT_PIN,
+      roster: DEFAULT_ROSTER.map((r) => ({ ...r })),
+      categories: DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }))
+    };
+
+    let allBallots = [];
+    let pendingNewServerPhoto = "";
+    let photoUploadTargetIndex = null;
+
+    const avatarSvgCache = new Map();
+    const photoCache = new Map();
+
+    // --- Local Persistence Helpers ---
+    function loadLocalState() {
+      try {
+        const savedCfg = localStorage.getItem(STORAGE_KEYS.config);
+        if (savedCfg) {
+          const parsed = JSON.parse(savedCfg);
+          configState = {
+            ministryName: parsed.ministryName || DEFAULT_MINISTRY_NAME,
+            eventTitle: parsed.eventTitle || DEFAULT_EVENT_TITLE,
+            eventSubtitle: parsed.eventSubtitle || DEFAULT_EVENT_SUBTITLE,
+            adminPin: String(parsed.adminPin || DEFAULT_PIN),
+            roster: Array.isArray(parsed.roster) && parsed.roster.length > 0 ? parsed.roster : DEFAULT_ROSTER.map((r) => ({ ...r })),
+            categories: Array.isArray(parsed.categories) && parsed.categories.length > 0 ? parsed.categories : DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }))
+          };
+        }
+      } catch (e) {
+        console.warn("Local config load fallback:", e);
+      }
+
+      try {
+        const savedBallots = localStorage.getItem(STORAGE_KEYS.ballots);
+        if (savedBallots) {
+          const parsedBallots = JSON.parse(savedBallots);
+          if (Array.isArray(parsedBallots)) allBallots = parsedBallots;
+        }
+      } catch (e) {
+        console.warn("Local ballots load fallback:", e);
+      }
+    }
+
+    function saveLocalConfig() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.config, JSON.stringify(configState));
+      } catch (e) {
+        console.warn("Could not save config locally:", e);
+      }
+    }
+
+    function saveLocalBallots() {
+      try {
+        localStorage.setItem(STORAGE_KEYS.ballots, JSON.stringify(allBallots));
+      } catch (e) {
+        console.warn("Could not save ballots locally:", e);
+      }
+    }
+
+    // --- String & Roster Utilities ---
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function normalizeName(name) {
+      return String(name || "").trim().toLowerCase().replace(/\s+/g, " ");
+    }
+
+    function normalizeVoterKey(name) {
+      return normalizeName(name).replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "") || "unknown_voter";
+    }
+
+    function getInitials(name) {
+      const cleaned = String(name || "").trim();
+      if (!cleaned) return "AS";
+      if (cleaned.includes(",")) {
+        const parts = cleaned.split(",");
+        const last = (parts[0] || "").trim().charAt(0);
+        const first = (parts[1] || "").trim().charAt(0);
+        return ((last + first) || cleaned.slice(0, 2)).toUpperCase();
+      }
+      const parts = cleaned.split(/\s+/).filter(Boolean);
+      return parts.length === 1 ? parts[0].slice(0, 2).toUpperCase() : (parts[0][0] + parts[parts.length - 1][0]).toUpperCase();
+    }
+
+    function generateDefaultAvatarSvg(name) {
+      const initials = getInitials(name);
+      if (avatarSvgCache.has(initials)) return avatarSvgCache.get(initials);
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#8B1E24"/><stop offset="100%" stop-color="#4A0E12"/></linearGradient></defs><rect width="120" height="120" rx="60" fill="url(#g)"/><circle cx="60" cy="60" r="55" fill="none" stroke="#C89D3C" stroke-width="3"/><text x="60" y="71" text-anchor="middle" fill="#F3DF9E" font-family="Inter,Arial,sans-serif" font-size="38" font-weight="700">${initials}</text></svg>`;
+      const uri = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svg);
+      avatarSvgCache.set(initials, uri);
+      return uri;
+    }
+
+    function getNormalizedRoster() {
+      if (!Array.isArray(configState.roster)) return [];
+      return configState.roster
+        .map((item) =>
+          typeof item === "string"
+            ? { name: item.trim(), photo: "" }
+            : { name: String(item.name || "").trim(), photo: String(item.photo || "").trim() }
+        )
+        .filter((m) => m.name.length > 0);
+    }
+
+    function findOfficialRosterName(candidate) {
+      const target = normalizeName(candidate);
+      if (!target) return "";
+      const match = getNormalizedRoster().find((m) => normalizeName(m.name) === target);
+      return match ? match.name : "";
+    }
+
+    function rebuildPhotoCache() {
+      photoCache.clear();
+      getNormalizedRoster().forEach((m) => {
+        photoCache.set(normalizeName(m.name), m.photo || generateDefaultAvatarSvg(m.name));
+      });
+    }
+
+    function getServerPhoto(name) {
+      const key = normalizeName(name);
+      if (photoCache.has(key)) return photoCache.get(key);
+      const fallback = generateDefaultAvatarSvg(name);
+      photoCache.set(key, fallback);
+      return fallback;
+    }
+
+    function getAllowedNomineesForCategory(cat) {
+      const rosterNames = getNormalizedRoster().map((m) => m.name);
+      if (!Array.isArray(cat.nominees) || cat.nominees.length === 0) {
+        return rosterNames;
+      }
+      const allowed = [];
+      cat.nominees.forEach((n) => {
+        const official = findOfficialRosterName(n);
+        if (official && !allowed.includes(official)) allowed.push(official);
+      });
+      return allowed.length > 0 ? allowed : rosterNames;
+    }
+
+    /**
+     * Center-crops and compresses images to 160x160 JPEG thumbnails.
+     */
+    function compressImageFileToDataUrl(file, maxSize = 160, quality = 0.65) {
+      return new Promise((resolve, reject) => {
+        if (!file || !file.type.startsWith("image/")) {
+          reject(new Error("Please select a valid image file."));
+          return;
+        }
+        const reader = new FileReader();
+        reader.onerror = () => reject(new Error("Failed to read file."));
+        reader.onload = () => {
+          const img = new Image();
+          img.onerror = () => reject(new Error("Could not load image."));
+          img.onload = () => {
+            try {
+              const canvas = document.createElement("canvas");
+              canvas.width = maxSize;
+              canvas.height = maxSize;
+              const ctx = canvas.getContext("2d");
+              const size = Math.min(img.width, img.height);
+              const sx = Math.max(0, (img.width - size) / 2);
+              const sy = Math.max(0, (img.height - size) / 2);
+              ctx.fillStyle = "#4A0E12";
+              ctx.fillRect(0, 0, maxSize, maxSize);
+              ctx.drawImage(img, sx, sy, size, size, 0, 0, maxSize, maxSize);
+              resolve(canvas.toDataURL("image/jpeg", quality));
+            } catch (err) {
+              reject(err);
+            }
+          };
+          img.src = reader.result;
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    // --- Toast & Confirm Modal ---
+    let toastTimer = null;
+    function showToast(message, type = "info") {
+      const toast = document.getElementById("toast-container");
+      toast.classList.remove("hidden");
+      toast.className = "toast-banner";
+      if (type === "error") {
+        toast.style.background = "#8B1E24";
+        toast.style.color = "#FFFDF7";
+      } else if (type === "success") {
+        toast.style.background = "#1E4D2B";
+        toast.style.color = "#FFFDF7";
+      } else {
+        toast.style.background = "#1C1917";
+        toast.style.color = "#F3DF9E";
+      }
+      toast.textContent = message;
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.add("hidden"), 3400);
+    }
+
+    function askConfirm(title, message) {
+      return new Promise((resolve) => {
+        const modal = document.getElementById("confirm-modal");
+        document.getElementById("confirm-modal-title").textContent = title;
+        document.getElementById("confirm-modal-message").textContent = message;
+        modal.classList.remove("hidden");
+
+        const okBtn = document.getElementById("confirm-ok-btn");
+        const cancelBtn = document.getElementById("confirm-cancel-btn");
+
+        const cleanup = (res) => {
+          modal.classList.add("hidden");
+          okBtn.removeEventListener("click", onOk);
+          cancelBtn.removeEventListener("click", onCancel);
+          resolve(res);
+        };
+        const onOk = () => cleanup(true);
+        const onCancel = () => cleanup(false);
+
+        okBtn.addEventListener("click", onOk);
+        cancelBtn.addEventListener("click", onCancel);
+      });
+    }
+
+    // --- Tab Navigation ---
+    function switchTab(tabName) {
+      const voteView = document.getElementById("view-vote");
+      const adminView = document.getElementById("view-admin");
+      const voteBtn = document.getElementById("tab-vote-btn");
+      const adminBtn = document.getElementById("tab-admin-btn");
+
+      if (tabName === "admin") {
+        voteView.classList.add("hidden");
+        adminView.classList.remove("hidden");
+        adminBtn.classList.add("active");
+        voteBtn.classList.remove("active");
+
+        if (isAdminUnlocked) {
+          document.getElementById("admin-lock-screen").classList.add("hidden");
+          document.getElementById("admin-dashboard-content").classList.remove("hidden");
+          renderAdminDashboard(false);
+        } else {
+          document.getElementById("admin-dashboard-content").classList.add("hidden");
+          document.getElementById("admin-lock-screen").classList.remove("hidden");
+          requestAnimationFrame(() => {
+            const pinEl = document.getElementById("admin-pin-input");
+            if (pinEl) pinEl.focus({ preventScroll: true });
+          });
+        }
+      } else {
+        adminView.classList.add("hidden");
+        voteView.classList.remove("hidden");
+        voteBtn.classList.add("active");
+        adminBtn.classList.remove("active");
+      }
+    }
+
+    document.getElementById("tab-vote-btn").addEventListener("click", () => switchTab("vote"));
+    document.getElementById("tab-admin-btn").addEventListener("click", () => switchTab("admin"));
+
+    // --- Branding ---
+    function applyBranding() {
+      document.getElementById("header-ministry-label").textContent = configState.ministryName || DEFAULT_MINISTRY_NAME;
+      document.getElementById("header-event-title").textContent = configState.eventTitle || DEFAULT_EVENT_TITLE;
+      document.getElementById("header-subtitle").textContent = configState.eventSubtitle || DEFAULT_EVENT_SUBTITLE;
+
+      const total = getNormalizedRoster().length;
+      document.getElementById("header-roster-badge").innerHTML = `<span>📋</span><span>${total} Official Servers</span>`;
+      document.getElementById("admin-roster-total-label").textContent = total;
+
+      const editMin = document.getElementById("edit-ministry-name");
+      const editTitle = document.getElementById("edit-event-title");
+      const editSub = document.getElementById("edit-event-subtitle");
+      const editPin = document.getElementById("edit-admin-pin");
+      if (editMin && document.activeElement !== editMin) editMin.value = configState.ministryName || DEFAULT_MINISTRY_NAME;
+      if (editTitle && document.activeElement !== editTitle) editTitle.value = configState.eventTitle || DEFAULT_EVENT_TITLE;
+      if (editSub && document.activeElement !== editSub) editSub.value = configState.eventSubtitle || DEFAULT_EVENT_SUBTITLE;
+      if (editPin && document.activeElement !== editPin) editPin.value = configState.adminPin || DEFAULT_PIN;
+    }
+
+    // --- Step 1: Official Roster Dropdown & Jump-to-Name Filter ---
+    function populateVoterDropdown(filterQuery = "") {
+      const select = document.getElementById("voter-roster-select");
+      const countEl = document.getElementById("voter-roster-count");
+      const q = normalizeName(filterQuery);
+      const prevSelected = select.value;
+
+      const names = getNormalizedRoster().map((m) => m.name);
+      const matched = q ? names.filter((n) => normalizeName(n).includes(q)) : names;
+
+      if (countEl) {
+        countEl.textContent = q ? `${matched.length} of ${names.length}` : `${names.length}`;
+      }
+
+      const frag = document.createDocumentFragment();
+      const defOpt = document.createElement("option");
+      defOpt.value = "";
+      defOpt.textContent = matched.length === 0 ? "-- No matching official server --" : "-- Select your name from the roster --";
+      frag.appendChild(defOpt);
+
+      matched.forEach((name) => {
+        const opt = document.createElement("option");
+        opt.value = name;
+        opt.textContent = name;
+        frag.appendChild(opt);
+      });
+
+      select.innerHTML = "";
+      select.appendChild(frag);
+
+      if (matched.includes(prevSelected)) {
+        select.value = prevSelected;
+      } else if (q && matched.length > 0) {
+        select.value = matched[0];
+      }
+    }
+
+    document.getElementById("voter-jump-filter").addEventListener("input", (e) => {
+      populateVoterDropdown(e.target.value);
+    });
+
+    // --- Targeted Ballot Updates (No Full-Page Re-render on Change) ---
+    function getAnsweredCount() {
+      let count = 0;
+      for (let i = 0; i < configState.categories.length; i++) {
+        const cat = configState.categories[i];
+        const sel = document.getElementById(`picker_select_${cat.id}`);
+        if (sel && findOfficialRosterName(sel.value)) count++;
+      }
+      return count;
+    }
+
+    function updateBallotProgressBar() {
+      const total = configState.categories.length;
+      const answered = getAnsweredCount();
+      const pill = document.getElementById("ballot-progress-pill");
+      if (pill) {
+        pill.textContent = `${answered} of ${total} Answered`;
+        pill.classList.toggle("complete", answered === total && total > 0);
+      }
+    }
+
+    function updateCategoryPickBanner(catId, chosenOfficialName) {
+      const banner = document.getElementById(`pick_banner_${catId}`);
+      if (!banner) return;
+
+      if (!chosenOfficialName) {
+        banner.classList.add("hidden");
+        banner.innerHTML = "";
+        return;
+      }
+
+      const photo = getServerPhoto(chosenOfficialName);
+      const fb = generateDefaultAvatarSvg(chosenOfficialName);
+      banner.classList.remove("hidden");
+      banner.innerHTML = `
+        <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+          <img src="${photo}" onerror="this.onerror=null;this.src='${fb}';" alt="${escapeHtml(chosenOfficialName)}" class="nominee-thumb" style="width:36px;height:36px;" />
+          <div style="min-width:0;">
+            <span style="display:block;font-size:10px;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;color:var(--forest-900);">Official Roster Pick</span>
+            <p class="font-display" style="margin:1px 0 0;font-size:14px;font-weight:800;color:var(--crimson-900);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(chosenOfficialName)}</p>
+          </div>
+        </div>
+        <button type="button" data-clear-cat="${escapeHtml(catId)}" class="btn-secondary-light">Clear</button>
+      `;
+    }
+
+    function renderSummaryPicksList(votesMap) {
+      const listEl = document.getElementById("summary-picks-list");
+      if (!listEl) return;
+      const frag = document.createDocumentFragment();
+
+      configState.categories.forEach((cat, idx) => {
+        const picked = (votesMap && votesMap[cat.id]) || "";
+        const row = document.createElement("div");
+        row.className = "summary-pick-item";
+
+        const left = document.createElement("span");
+        left.style.color = "var(--ink-700)";
+        left.style.fontWeight = "600";
+        left.textContent = `${idx + 1}. ${cat.icon || "🏅"} ${cat.title}`;
+
+        const right = document.createElement("span");
+        right.style.fontWeight = "800";
+        right.style.textAlign = "right";
+        right.style.color = picked ? "var(--crimson-900)" : "var(--ink-500)";
+        right.textContent = picked || "Not selected";
+
+        row.appendChild(left);
+        row.appendChild(right);
+        frag.appendChild(row);
+      });
+
+      listEl.innerHTML = "";
+      listEl.appendChild(frag);
+    }
+
+    function updateDraftOrSubmittedSummaryPanel() {
+      const panel = document.getElementById("post-vote-summary-panel");
+      if (!panel) return;
+
+      const existingBallot = activeVoterName
+        ? allBallots.find((b) => normalizeVoterKey(b.voterName) === normalizeVoterKey(activeVoterName))
+        : null;
+
+      if (existingBallot) {
+        panel.classList.remove("hidden");
+        document.getElementById("summary-panel-heading").textContent = "Submitted Official Ballot Summary";
+        document.getElementById("summary-panel-subtext").textContent = "This official ballot is recorded and locked for this server.";
+
+        const badge = document.getElementById("summary-status-badge");
+        badge.className = "status-badge-submitted";
+        badge.textContent = "✓ Submitted / Locked";
+
+        const votesObj = existingBallot.votes || {};
+        let count = 0;
+        configState.categories.forEach((cat) => {
+          if (findOfficialRosterName(votesObj[cat.id])) count++;
+        });
+
+        document.getElementById("summary-meta-voter").textContent = existingBallot.voterName;
+        document.getElementById("summary-meta-status").textContent = "Submitted / Locked";
+        document.getElementById("summary-meta-answered").textContent = `${count} / ${configState.categories.length}`;
+        document.getElementById("summary-meta-time").textContent = existingBallot.submittedAt
+          ? new Date(existingBallot.submittedAt).toLocaleString()
+          : "Recorded";
+
+        renderSummaryPicksList(votesObj);
+        return;
+      }
+
+      const answered = getAnsweredCount();
+      if (activeVoterName && answered > 0) {
+        const draftVotes = {};
+        configState.categories.forEach((cat) => {
+          const sel = document.getElementById(`picker_select_${cat.id}`);
+          const official = sel ? findOfficialRosterName(sel.value) : "";
+          if (official) draftVotes[cat.id] = official;
+        });
+
+        panel.classList.remove("hidden");
+        document.getElementById("summary-panel-heading").textContent = "Current Ballot Draft Status";
+        document.getElementById("summary-panel-subtext").textContent = "Draft preview before final submission. Submit all 21 categories to lock your ballot.";
+
+        const badge = document.getElementById("summary-status-badge");
+        badge.className = "status-badge-draft";
+        badge.textContent = "✎ Draft (Unsubmitted)";
+
+        document.getElementById("summary-meta-voter").textContent = activeVoterName;
+        document.getElementById("summary-meta-status").textContent = "Draft";
+        document.getElementById("summary-meta-answered").textContent = `${answered} / ${configState.categories.length}`;
+        document.getElementById("summary-meta-time").textContent = "Not yet submitted";
+
+        renderSummaryPicksList(draftVotes);
+      } else {
+        panel.classList.add("hidden");
+      }
+    }
+
+    // --- Render 21 Award Categories with Lightweight <select> Dropdowns ---
+    function buildCategoryCardElement(cat, awardNumber, previousSelection) {
+      const card = document.createElement("div");
+      card.className = "liturgical-card";
+
+      const allowedNominees = getAllowedNomineesForCategory(cat);
+      const matchedPrev = findOfficialRosterName(previousSelection);
+      const validSelection = matchedPrev && allowedNominees.includes(matchedPrev) ? matchedPrev : "";
+
+      const topRow = document.createElement("div");
+      topRow.style.display = "flex";
+      topRow.style.alignItems = "flex-start";
+      topRow.style.gap = "12px";
+      topRow.style.marginBottom = "12px";
+
+      const iconBox = document.createElement("div");
+      iconBox.style.width = "38px";
+      iconBox.style.height = "38px";
+      iconBox.style.borderRadius = "11px";
+      iconBox.style.background = "var(--crimson-900)";
+      iconBox.style.color = "var(--gold-300)";
+      iconBox.style.display = "flex";
+      iconBox.style.alignItems = "center";
+      iconBox.style.justifyContent = "center";
+      iconBox.style.fontSize = "18px";
+      iconBox.style.flexShrink = "0";
+      iconBox.textContent = cat.icon || "🏅";
+
+      const textCol = document.createElement("div");
+      textCol.style.flex = "1";
+      textCol.style.minWidth = "0";
+
+      const metaLine = document.createElement("div");
+      metaLine.style.display = "flex";
+      metaLine.style.alignItems = "center";
+      metaLine.style.justifyContent = "space-between";
+      metaLine.style.gap = "8px";
+      metaLine.style.flexWrap = "wrap";
+
+      const awardTag = document.createElement("span");
+      awardTag.style.fontSize = "11px";
+      awardTag.style.fontWeight = "800";
+      awardTag.style.letterSpacing = "0.05em";
+      awardTag.style.textTransform = "uppercase";
+      awardTag.style.color = "var(--gold-600)";
+      awardTag.textContent = `Award #${awardNumber}`;
+
+      const rosterBadge = document.createElement("span");
+      rosterBadge.className = "count-pill";
+      rosterBadge.style.padding = "2px 9px";
+      rosterBadge.style.fontSize = "11px";
+      rosterBadge.textContent = `${allowedNominees.length} on roster`;
+
+      metaLine.appendChild(awardTag);
+      metaLine.appendChild(rosterBadge);
+
+      const titleEl = document.createElement("h3");
+      titleEl.className = "font-display";
+      titleEl.style.margin = "3px 0";
+      titleEl.style.fontSize = "17px";
+      titleEl.style.fontWeight = "800";
+      titleEl.style.color = "var(--crimson-900)";
+      titleEl.textContent = cat.title;
+
+      const descEl = document.createElement("p");
+      descEl.className = "card-subtext";
+      descEl.textContent = cat.description || "";
+
+      textCol.appendChild(metaLine);
+      textCol.appendChild(titleEl);
+      textCol.appendChild(descEl);
+
+      topRow.appendChild(iconBox);
+      topRow.appendChild(textCol);
+      card.appendChild(topRow);
+
+      const selectWrap = document.createElement("div");
+      const labelEl = document.createElement("label");
+      labelEl.htmlFor = `picker_select_${cat.id}`;
+      labelEl.className = "field-label";
+      labelEl.textContent = "Choose Nominee from Official Roster";
+
+      const selectEl = document.createElement("select");
+      selectEl.id = `picker_select_${cat.id}`;
+      selectEl.dataset.catId = cat.id;
+      selectEl.className = "form-select";
+
+      const placeholderOpt = document.createElement("option");
+      placeholderOpt.value = "";
+      placeholderOpt.textContent = "-- Select an official altar server --";
+      selectEl.appendChild(placeholderOpt);
+
+      allowedNominees.forEach((nomName) => {
+        const opt = document.createElement("option");
+        opt.value = nomName;
+        opt.textContent = nomName;
+        if (nomName === validSelection) opt.selected = true;
+        selectEl.appendChild(opt);
+      });
+
+      selectWrap.appendChild(labelEl);
+      selectWrap.appendChild(selectEl);
+      card.appendChild(selectWrap);
+
+      const pickBanner = document.createElement("div");
+      pickBanner.id = `pick_banner_${cat.id}`;
+      pickBanner.className = "selected-pick-banner hidden";
+      card.appendChild(pickBanner);
+
+      return card;
+    }
+
+    function renderBallotCategories(force = false) {
+      const structureKey = JSON.stringify({
+        categories: configState.categories,
+        rosterNames: getNormalizedRoster().map((m) => m.name)
+      });
+
+      if (!force && structureKey === lastBallotStructureKey) {
+        updateBallotProgressBar();
+        updateDraftOrSubmittedSummaryPanel();
+        return;
+      }
+      lastBallotStructureKey = structureKey;
+      rebuildPhotoCache();
+
+      const savedMap = {};
+      configState.categories.forEach((cat) => {
+        const prevEl = document.getElementById(`picker_select_${cat.id}`);
+        if (prevEl && prevEl.value) savedMap[cat.id] = prevEl.value;
+      });
+
+      document.getElementById("category-count-pill").textContent = `${configState.categories.length} Categories`;
+      const container = document.getElementById("ballot-categories-container");
+      const frag = document.createDocumentFragment();
+
+      const majorCats = configState.categories.filter((c) => (c.group || "major") === "major");
+      const funCats = configState.categories.filter((c) => c.group === "fun");
+      let awardNum = 1;
+
+      if (majorCats.length > 0) {
+        const majorHeader = document.createElement("div");
+        majorHeader.id = "section-major-awards";
+        majorHeader.className = "part-banner-major";
+        majorHeader.innerHTML = `
+          <div>
+            <span style="display:block;font-size:10px;font-weight:800;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold-300);">Part I • Solemn &amp; Ministry Honors</span>
+            <h3 class="font-display" style="margin:2px 0 0;font-size:18px;font-weight:800;color:var(--white);">Major &amp; Service Awards</h3>
+          </div>
+          <span class="status-chip">${majorCats.length} Awards</span>
+        `;
+        frag.appendChild(majorHeader);
+        majorCats.forEach((cat) => frag.appendChild(buildCategoryCardElement(cat, awardNum++, savedMap[cat.id] || "")));
+      }
+
+      if (funCats.length > 0) {
+        const funHeader = document.createElement("div");
+        funHeader.id = "section-fun-awards";
+        funHeader.className = "part-banner-fun";
+        funHeader.innerHTML = `
+          <div>
+            <span style="display:block;font-size:10px;font-weight:800;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold-300);">Part II • Fellowship &amp; Sacristy Vibes</span>
+            <h3 class="font-display" style="margin:2px 0 0;font-size:18px;font-weight:800;color:var(--white);">Fun &amp; Lighthearted Awards</h3>
+          </div>
+          <span class="roster-chip">${funCats.length} Awards</span>
+        `;
+        frag.appendChild(funHeader);
+        funCats.forEach((cat) => frag.appendChild(buildCategoryCardElement(cat, awardNum++, savedMap[cat.id] || "")));
+      }
+
+      container.innerHTML = "";
+      container.appendChild(frag);
+
+      configState.categories.forEach((cat) => {
+        const sel = document.getElementById(`picker_select_${cat.id}`);
+        const official = sel ? findOfficialRosterName(sel.value) : "";
+        updateCategoryPickBanner(cat.id, official);
+      });
+
+      updateBallotProgressBar();
+      updateDraftOrSubmittedSummaryPanel();
+    }
+
+    // Event delegation on categories container for <select> changes and Clear buttons
+    document.getElementById("ballot-categories-container").addEventListener("change", (e) => {
+      const target = e.target;
+      if (target && target.matches("select[data-cat-id]")) {
+        const catId = target.dataset.catId;
+        const official = findOfficialRosterName(target.value);
+        target.value = official;
+        updateCategoryPickBanner(catId, official);
+        updateBallotProgressBar();
+        updateDraftOrSubmittedSummaryPanel();
+      }
+    });
+
+    document.getElementById("ballot-categories-container").addEventListener("click", (e) => {
+      const clearBtn = e.target.closest("button[data-clear-cat]");
+      if (!clearBtn) return;
+      const catId = clearBtn.getAttribute("data-clear-cat");
+      const sel = document.getElementById(`picker_select_${catId}`);
+      if (sel) sel.value = "";
+      updateCategoryPickBanner(catId, "");
+      updateBallotProgressBar();
+      updateDraftOrSubmittedSummaryPanel();
+    });
+
+    // --- Voter Sign-In & Ballot Lock State ---
+    function syncBallotLockState() {
+      const ballotForm = document.getElementById("ballot-form");
+      const alreadyVoted = Boolean(
+        activeVoterName && allBallots.some((b) => normalizeVoterKey(b.voterName) === normalizeVoterKey(activeVoterName))
+      );
+      if (ballotForm) {
+        ballotForm.classList.toggle("hidden", alreadyVoted);
+      }
+      updateDraftOrSubmittedSummaryPanel();
+    }
+
+    function setSignedInVoter(officialName) {
+      activeVoterName = officialName ? findOfficialRosterName(officialName) : "";
+      const signinControls = document.getElementById("voter-signin-controls");
+      const signedinBanner = document.getElementById("voter-signedin-banner");
+      const navBadge = document.getElementById("active-voter-badge");
+
+      if (!activeVoterName) {
+        signinControls.classList.remove("hidden");
+        signedinBanner.classList.add("hidden");
+        navBadge.classList.add("hidden");
+        syncBallotLockState();
+        return;
+      }
+
+      signinControls.classList.add("hidden");
+      signedinBanner.classList.remove("hidden");
+      document.getElementById("signedin-voter-label").textContent = activeVoterName;
+
+      const avatarEl = document.getElementById("signedin-voter-avatar");
+      if (avatarEl) {
+        avatarEl.src = getServerPhoto(activeVoterName);
+        avatarEl.onerror = () => { avatarEl.src = generateDefaultAvatarSvg(activeVoterName); };
+      }
+
+      navBadge.classList.remove("hidden");
+      document.getElementById("active-voter-name-display").textContent = activeVoterName;
+      syncBallotLockState();
+    }
+
+    document.getElementById("confirm-voter-btn").addEventListener("click", () => {
+      const selectEl = document.getElementById("voter-roster-select");
+      const official = findOfficialRosterName(selectEl.value);
+      if (!official) {
+        showToast("Please select your name from the official 128-server roster.", "error");
+        selectEl.focus();
+        return;
+      }
+      setSignedInVoter(official);
+      showToast(`Signed in as ${official}`, "success");
+    });
+
+    document.getElementById("change-voter-btn").addEventListener("click", () => {
+      document.getElementById("voter-jump-filter").value = "";
+      populateVoterDropdown("");
+      setSignedInVoter("");
+    });
+
+    document.getElementById("jump-live-results-btn").addEventListener("click", () => {
+      switchTab("admin");
+    });
+
+    // --- Submit Official Ballot ---
+    document.getElementById("ballot-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+
+      if (!activeVoterName) {
+        showToast("Please sign in with your name from the official roster in Step 1.", "error");
+        document.getElementById("voter-roster-select").focus();
+        return;
+      }
+
+      const already = allBallots.find((b) => normalizeVoterKey(b.voterName) === normalizeVoterKey(activeVoterName));
+      if (already) {
+        syncBallotLockState();
+        showToast("This official server has already submitted a ballot.", "info");
+        return;
+      }
+
+      const votes = {};
+      const missingTitles = [];
+
+      for (let i = 0; i < configState.categories.length; i++) {
+        const cat = configState.categories[i];
+        const sel = document.getElementById(`picker_select_${cat.id}`);
+        const officialNom = sel ? findOfficialRosterName(sel.value) : "";
+        const allowed = getAllowedNomineesForCategory(cat);
+        if (!officialNom || !allowed.includes(officialNom)) {
+          missingTitles.push(cat.title);
+        } else {
+          votes[cat.id] = officialNom;
+        }
+      }
+
+      if (missingTitles.length > 0) {
+        showToast(`Please select an official server for ${missingTitles.length} remaining category(ies), starting with: ${missingTitles[0]}`, "error");
+        return;
+      }
+
+      const confirmed = await askConfirm(
+        "Submit Official Ballot?",
+        `Record 1 official ballot for "${activeVoterName}" across all ${configState.categories.length} categories?`
+      );
+      if (!confirmed) return;
+
+      const submitBtn = document.getElementById("submit-ballot-btn");
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = `<span>⏳</span><span>Recording Ballot...</span>`;
+
+      try {
+        const voterKey = normalizeVoterKey(activeVoterName);
+        const record = {
+          voterName: activeVoterName,
+          voterKey,
+          status: "submitted",
+          votes,
+          submittedAt: new Date().toISOString(),
+          uid: currentUser?.uid || "local-device"
+        };
+
+        allBallots = allBallots.filter((b) => normalizeVoterKey(b.voterName) !== voterKey).concat(record);
+        saveLocalBallots();
+
+        if (currentUser && db) {
+          const ballotRef = doc(db, "artifacts", appId, "public", "data", "altar_server_ballots", voterKey);
+          await setDoc(ballotRef, record);
+        }
+
+        syncBallotLockState();
+        if (isAdminUnlocked) renderAdminDashboard(true);
+        document.getElementById("post-vote-summary-panel").scrollIntoView({ behavior: "smooth", block: "start" });
+        showToast("Official ballot recorded! Summary displayed above.", "success");
+      } catch (err) {
+        console.error("Submit error:", err);
+        showToast("Could not record ballot: " + err.message, "error");
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = `<span>🎄</span><span>Submit Official Votes</span>`;
+      }
+    });
+
+    // --- Admin Authentication & Sub-Tabs ---
+    function unlockAdminDashboard() {
+      const pinEl = document.getElementById("admin-pin-input");
+      const entered = pinEl ? pinEl.value.trim() : "";
+      const expectedPin = String(configState.adminPin || DEFAULT_PIN);
+      if (entered === expectedPin) {
+        isAdminUnlocked = true;
+        document.getElementById("admin-lock-screen").classList.add("hidden");
+        document.getElementById("admin-dashboard-content").classList.remove("hidden");
+        if (pinEl) pinEl.value = "";
+        renderAdminDashboard(true);
+        showToast("Admin dashboard unlocked.", "success");
+      } else {
+        showToast(`Incorrect PIN. Default PIN is ${expectedPin}.`, "error");
+      }
+    }
+
+    document.getElementById("unlock-admin-btn").addEventListener("click", unlockAdminDashboard);
+    document.getElementById("admin-pin-input").addEventListener("keydown", (e) => {
+      if (e.key === "Enter") {
+        e.preventDefault();
+        unlockAdminDashboard();
+      }
+    });
+
+    document.getElementById("lock-admin-btn").addEventListener("click", () => {
+      isAdminUnlocked = false;
+      lastAdminRenderKey = "";
+      document.getElementById("admin-dashboard-content").classList.add("hidden");
+      document.getElementById("admin-lock-screen").classList.remove("hidden");
+    });
+
+    document.querySelectorAll(".admin-subtab-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const sub = btn.getAttribute("data-admin-subtab");
+        document.querySelectorAll(".admin-subtab-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        ["results", "roster", "categories", "voters"].forEach((name) => {
+          document.getElementById(`admin-sub-${name}`).classList.toggle("hidden", name !== sub);
+        });
+      });
+    });
+
+    // --- Admin Tallies & Views ---
+    function computeTallies() {
+      const tallies = {};
+      configState.categories.forEach((cat) => { tallies[cat.id] = {}; });
+      allBallots.forEach((ballot) => {
+        const votes = ballot.votes || {};
+        configState.categories.forEach((cat) => {
+          const officialNom = findOfficialRosterName(votes[cat.id]);
+          if (officialNom) {
+            tallies[cat.id][officialNom] = (tallies[cat.id][officialNom] || 0) + 1;
+          }
+        });
+      });
+      return tallies;
+    }
+
+    function renderAdminRosterList() {
+      const roster = getNormalizedRoster();
+      document.getElementById("roster-count-badge").textContent = `${roster.length} Servers`;
+      const container = document.getElementById("admin-roster-list");
+      const infoEl = document.getElementById("admin-roster-filter-info");
+      if (!container) return;
+
+      const q = normalizeName(adminRosterSearchTerm);
+      const indexed = roster.map((member, idx) => ({ member, idx }));
+      const matched = q ? indexed.filter(({ member }) => normalizeName(member.name).includes(q)) : indexed;
+      const paginate = !q && !adminRosterShowAll && matched.length > ADMIN_ROSTER_PAGE_SIZE;
+      const visible = paginate ? matched.slice(0, ADMIN_ROSTER_PAGE_SIZE) : matched;
+
+      if (infoEl) {
+        if (q) infoEl.textContent = `Showing ${matched.length} of ${roster.length}`;
+        else if (paginate) infoEl.textContent = `Showing first ${visible.length} of ${roster.length}`;
+        else infoEl.textContent = `Showing all ${matched.length} servers`;
+      }
+
+      if (visible.length === 0) {
+        container.innerHTML = `<p style="grid-column:1/-1;text-align:center;font-size:12px;color:var(--ink-500);padding:12px;">No server matches "${escapeHtml(q)}".</p>`;
+        return;
+      }
+
+      const frag = document.createDocumentFragment();
+      visible.forEach(({ member, idx }) => {
+        const hasPhoto = Boolean(member.photo);
+        const photoUrl = hasPhoto ? member.photo : generateDefaultAvatarSvg(member.name);
+        const fbUrl = generateDefaultAvatarSvg(member.name);
+
+        const card = document.createElement("div");
+        card.className = "roster-member-card";
+        card.innerHTML = `
+          <div style="display:flex;align-items:center;gap:10px;min-width:0;">
+            <img src="${photoUrl}" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='${fbUrl}';" alt="${escapeHtml(member.name)}" class="nominee-thumb" />
+            <div style="min-width:0;">
+              <p style="margin:0;font-size:12.5px;font-weight:700;color:var(--ink-900);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${escapeHtml(member.name)}</p>
+              <span style="font-size:11px;color:${hasPhoto ? "var(--forest-900)" : "var(--ink-500)"};font-weight:${hasPhoto ? "700" : "400"};">
+                ${hasPhoto ? "160×160 portrait" : "Initial monogram"}
+              </span>
+            </div>
+          </div>
+          <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+            <button type="button" onclick="triggerRosterPhotoUpload(${idx})" class="btn-secondary-light">📷 ${hasPhoto ? "Edit" : "Photo"}</button>
+            ${hasPhoto ? `<button type="button" onclick="clearRosterPhoto(${idx})" class="btn-secondary-light">✕</button>` : ""}
+            <button type="button" onclick="removeRosterMember(${idx})" class="btn-secondary-light">🗑️</button>
+          </div>
+        `;
+        frag.appendChild(card);
+      });
+
+      if (!q && matched.length > ADMIN_ROSTER_PAGE_SIZE) {
+        const foot = document.createElement("div");
+        foot.style.gridColumn = "1 / -1";
+        foot.style.display = "flex";
+        foot.style.justifyContent = "center";
+        foot.style.paddingTop = "4px";
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "btn-secondary-light";
+        btn.textContent = adminRosterShowAll ? `Show Top ${ADMIN_ROSTER_PAGE_SIZE}` : `Show All ${matched.length} Servers`;
+        btn.addEventListener("click", () => {
+          adminRosterShowAll = !adminRosterShowAll;
+          renderAdminRosterList();
+        });
+        foot.appendChild(btn);
+        frag.appendChild(foot);
+      }
+
+      container.innerHTML = "";
+      container.appendChild(frag);
+    }
+
+    document.getElementById("admin-roster-search").addEventListener("input", (e) => {
+      adminRosterSearchTerm = e.target.value;
+      renderAdminRosterList();
+    });
+
+    function renderAdminDashboard(force = false) {
+      if (!isAdminUnlocked) return;
+      const key = JSON.stringify({ bLen: allBallots.length, cfg: configState });
+      if (!force && key === lastAdminRenderKey) return;
+      lastAdminRenderKey = key;
+
+      rebuildPhotoCache();
+      const roster = getNormalizedRoster();
+      document.getElementById("total-ballots-count").textContent = allBallots.length;
+
+      // 1. Live Results
+      const resultsEl = document.getElementById("admin-sub-results");
+      const tallies = computeTallies();
+      resultsEl.innerHTML = "";
+
+      const buildResultsGroup = (headingText, subText, cats, bannerClass) => {
+        if (cats.length === 0) return;
+        const banner = document.createElement("div");
+        banner.className = bannerClass;
+        banner.innerHTML = `
+          <div>
+            <span style="display:block;font-size:10px;font-weight:800;letter-spacing:0.07em;text-transform:uppercase;color:var(--gold-300);">${subText}</span>
+            <h3 class="font-display" style="margin:2px 0 0;font-size:17px;font-weight:800;color:var(--white);">${headingText}</h3>
+          </div>
+          <span style="font-size:12px;font-weight:700;color:var(--gold-300);">${cats.length} Awards</span>
+        `;
+        resultsEl.appendChild(banner);
+
+        cats.forEach((cat) => {
+          const entries = Object.entries(tallies[cat.id] || {}).sort((a, b) => b[1] - a[1]);
+          const catTotal = entries.reduce((sum, [, c]) => sum + c, 0);
+          const topCount = entries.length > 0 ? entries[0][1] : 0;
+
+          const rows = entries.length === 0
+            ? `<p style="margin:0;font-size:12px;font-style:italic;color:var(--ink-500);">No votes recorded yet.</p>`
+            : entries.map(([name, count]) => {
+                const pct = catTotal > 0 ? Math.round((count / catTotal) * 100) : 0;
+                const leader = count > 0 && count === topCount;
+                const photo = getServerPhoto(name);
+                const fb = generateDefaultAvatarSvg(name);
+                return `
+                  <div style="display:flex;align-items:center;gap:10px;">
+                    <img src="${photo}" onerror="this.onerror=null;this.src='${fb}';" alt="${escapeHtml(name)}" class="nominee-thumb" style="border-color:${leader ? "var(--gold-500)" : "#D6D3D1"};" />
+                    <div style="flex:1;min-width:0;">
+                      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;margin-bottom:4px;">
+                        <span style="font-weight:700;color:${leader ? "var(--crimson-900)" : "var(--ink-900)"};overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">
+                          ${leader ? "🏆 " : ""}${escapeHtml(name)}
+                        </span>
+                        <span style="font-weight:800;color:var(--ink-900);white-space:nowrap;">${count} (${pct}%)</span>
+                      </div>
+                      <div class="progress-track">
+                        <div class="${leader ? "progress-fill-leader" : "progress-fill-normal"}" style="width:${pct}%;"></div>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join("");
+
+          const card = document.createElement("div");
+          card.className = "liturgical-card";
+          card.innerHTML = `
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px;">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <span style="font-size:19px;">${cat.icon || "🏅"}</span>
+                <h4 class="font-display" style="margin:0;font-size:16px;font-weight:800;color:var(--crimson-900);">${escapeHtml(cat.title)}</h4>
+              </div>
+              <span class="count-pill">${catTotal} vote${catTotal === 1 ? "" : "s"}</span>
+            </div>
+            <div class="stack-md">${rows}</div>
+          `;
+          resultsEl.appendChild(card);
+        });
+      };
+
+      buildResultsGroup("Major & Service Awards", "Part I • Official Tally", configState.categories.filter((c) => (c.group || "major") === "major"), "part-banner-major");
+      buildResultsGroup("Fun & Lighthearted Awards", "Part II • Official Tally", configState.categories.filter((c) => c.group === "fun"), "part-banner-fun");
+
+      // 2. Roster
+      renderAdminRosterList();
+
+      // 3. Categories Editor
+      const catEditor = document.getElementById("admin-categories-editor");
+      catEditor.innerHTML = "";
+      configState.categories.forEach((cat, idx) => {
+        const isFun = cat.group === "fun";
+        const allowedList = getAllowedNomineesForCategory(cat);
+        const restrictedNames = Array.isArray(cat.nominees) ? cat.nominees : [];
+
+        const chipsHtml = restrictedNames.map((nom, nIdx) => `
+          <span style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--white);border:1px solid var(--border-soft);font-size:12px;color:var(--ink-900);">
+            ${escapeHtml(nom)}
+            <button type="button" onclick="removeNomineeFromCat(${idx}, ${nIdx})" style="border:none;background:none;color:var(--crimson-800);font-weight:800;cursor:pointer;">&times;</button>
+          </span>
+        `).join("");
+
+        const card = document.createElement("div");
+        card.className = "liturgical-card stack-md";
+        card.innerHTML = `
+          <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <span class="${isFun ? "step-badge-forest" : "step-badge-crimson"}">${isFun ? "Fun & Lighthearted" : "Major & Service"}</span>
+              <span style="font-size:11px;font-weight:700;color:var(--ink-500);">Award #${idx + 1} • ${allowedList.length} eligible</span>
+            </div>
+            <button type="button" onclick="deleteCategory(${idx})" class="btn-secondary-light" style="color:var(--crimson-800);border-color:rgba(139,30,36,0.35);">🗑️ Delete</button>
+          </div>
+
+          <div class="grid-12">
+            <div class="col-sm-2">
+              <label for="edit-cat-icon-${idx}" class="field-label">Icon</label>
+              <input type="text" id="edit-cat-icon-${idx}" maxlength="4" value="${escapeHtml(cat.icon || "🏅")}" class="form-input" style="text-align:center;" />
+            </div>
+            <div class="col-sm-6">
+              <label for="edit-cat-title-${idx}" class="field-label">Award Title</label>
+              <input type="text" id="edit-cat-title-${idx}" value="${escapeHtml(cat.title || "")}" class="form-input" style="font-weight:700;" />
+            </div>
+            <div class="col-sm-4">
+              <label for="edit-cat-group-${idx}" class="field-label">Section</label>
+              <select id="edit-cat-group-${idx}" class="form-select">
+                <option value="major" ${!isFun ? "selected" : ""}>Major &amp; Service Awards</option>
+                <option value="fun" ${isFun ? "selected" : ""}>Fun &amp; Lighthearted Awards</option>
+              </select>
+            </div>
+            <div class="col-sm-12">
+              <label for="edit-cat-desc-${idx}" class="field-label">Description</label>
+              <input type="text" id="edit-cat-desc-${idx}" value="${escapeHtml(cat.description || "")}" class="form-input" />
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:flex-end;">
+            <button type="button" onclick="saveCategoryChanges(${idx})" class="btn-crimson" style="padding:8px 15px;font-size:12px;">💾 Save Category</button>
+          </div>
+
+          <div style="padding-top:10px;border-top:1px solid rgba(200,157,60,0.25);" class="stack-md">
+            <span class="field-label" style="margin-bottom:0;">Nominee Pool Restriction (Optional — defaults to all ${roster.length} official servers):</span>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;">
+              ${chipsHtml || `<span style="font-size:12px;font-style:italic;color:var(--ink-500);">Open to all ${roster.length} official servers</span>`}
+            </div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;">
+              <select id="add-nom-select-${idx}" class="form-select" style="flex:1;min-width:200px;">
+                <option value="">-- Pick official server to restrict pool --</option>
+                ${roster.map((m) => `<option value="${escapeHtml(m.name)}">${escapeHtml(m.name)}</option>`).join("")}
+              </select>
+              <button type="button" onclick="addNomineeToCat(${idx})" class="btn-forest" style="width:auto;">+ Restrict Nominee</button>
+            </div>
+          </div>
+        `;
+        catEditor.appendChild(card);
+      });
+
+      // 4. Voter Turnout & Submitted Ballots
+      const submittedKeys = new Set(allBallots.map((b) => normalizeVoterKey(b.voterName)));
+      const pctTurnout = roster.length > 0 ? Math.round((submittedKeys.size / roster.length) * 100) : 0;
+      document.getElementById("turnout-summary-text").textContent =
+        `${submittedKeys.size} of ${roster.length} official servers have submitted (${pctTurnout}% turnout).`;
+
+      const logContainer = document.getElementById("admin-voter-log-list");
+      const ballotByKey = new Map();
+      allBallots.forEach((b) => ballotByKey.set(normalizeVoterKey(b.voterName), b));
+
+      const frag = document.createDocumentFragment();
+      roster.forEach((member) => {
+        const key = normalizeVoterKey(member.name);
+        const ballot = ballotByKey.get(key);
+        const isSubmitted = Boolean(ballot);
+        const card = document.createElement("div");
+        card.className = "roster-member-card";
+
+        const leftDiv = document.createElement("div");
+        leftDiv.style.minWidth = "0";
+
+        const nameP = document.createElement("p");
+        nameP.style.margin = "0";
+        nameP.style.fontSize = "12.5px";
+        nameP.style.fontWeight = "700";
+        nameP.style.color = "var(--ink-900)";
+        nameP.textContent = member.name;
+
+        const statusSpan = document.createElement("span");
+        statusSpan.style.fontSize = "11px";
+        statusSpan.style.fontWeight = "700";
+        statusSpan.style.color = isSubmitted ? "var(--forest-900)" : "var(--ink-500)";
+        statusSpan.textContent = isSubmitted
+          ? `✓ Submitted (${ballot.submittedAt ? new Date(ballot.submittedAt).toLocaleTimeString() : "Recorded"})`
+          : "Pending";
+
+        leftDiv.appendChild(nameP);
+        leftDiv.appendChild(statusSpan);
+        card.appendChild(leftDiv);
+
+        if (isSubmitted) {
+          const resetBtn = document.createElement("button");
+          resetBtn.type = "button";
+          resetBtn.className = "btn-secondary-light";
+          resetBtn.textContent = "Reset";
+          resetBtn.addEventListener("click", () => deleteSingleBallot(key, member.name));
+          card.appendChild(resetBtn);
+        }
+
+        frag.appendChild(card);
+      });
+
+      logContainer.innerHTML = "";
+      logContainer.appendChild(frag);
+    }
+
+    // --- Persist Config (Local + Optional Firestore) ---
+    async function persistConfig(toastMsg = "") {
+      saveLocalConfig();
+      rebuildPhotoCache();
+      applyBranding();
+      populateVoterDropdown(document.getElementById("voter-jump-filter").value);
+      lastBallotStructureKey = "";
+      lastAdminRenderKey = "";
+      renderBallotCategories(true);
+      if (isAdminUnlocked) renderAdminDashboard(true);
+      if (toastMsg) showToast(toastMsg, "success");
+
+      if (currentUser && db) {
+        try {
+          const cfgRef = doc(db, "artifacts", appId, "public", "data", "altar_server_config", "main");
+          await setDoc(cfgRef, {
+            ministryName: configState.ministryName,
+            eventTitle: configState.eventTitle,
+            eventSubtitle: configState.eventSubtitle,
+            adminPin: configState.adminPin,
+            roster: getNormalizedRoster(),
+            categories: configState.categories,
+            updatedAt: new Date().toISOString()
+          });
+        } catch (err) {
+          console.error("Firestore config sync error:", err);
+        }
+      }
+    }
+
+    document.getElementById("save-branding-btn").addEventListener("click", async () => {
+      configState.ministryName = document.getElementById("edit-ministry-name").value.trim() || DEFAULT_MINISTRY_NAME;
+      configState.eventTitle = document.getElementById("edit-event-title").value.trim() || DEFAULT_EVENT_TITLE;
+      configState.eventSubtitle = document.getElementById("edit-event-subtitle").value.trim() || DEFAULT_EVENT_SUBTITLE;
+      const nextPin = document.getElementById("edit-admin-pin").value.trim();
+      if (nextPin) configState.adminPin = nextPin;
+      await persistConfig("Header & Admin settings saved!");
+    });
+
+    document.getElementById("sync-official-roster-btn").addEventListener("click", async () => {
+      const ok = await askConfirm(
+        "Sync Official 128-Server Roster?",
+        "Ensure all 128 official Saint Francis Xavier Parish servers are present while preserving uploaded portraits."
+      );
+      if (!ok) return;
+
+      const map = new Map();
+      getNormalizedRoster().forEach((m) => map.set(normalizeName(m.name), m));
+      OFFICIAL_ROSTER_NAMES.forEach((officialName) => {
+        const key = normalizeName(officialName);
+        if (!map.has(key)) map.set(key, { name: officialName, photo: "" });
+      });
+      configState.roster = Array.from(map.values()).sort((a, b) => a.name.localeCompare(b.name));
+      await persistConfig(`Synced official roster (${configState.roster.length} servers).`);
+    });
+
+    document.getElementById("new-server-photo-file").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      try {
+        const compressed = await compressImageFileToDataUrl(file, 160, 0.65);
+        pendingNewServerPhoto = compressed;
+        document.getElementById("new-photo-file-label").textContent = "Ready";
+        document.getElementById("new-server-preview-img").src = compressed;
+        document.getElementById("new-server-preview-wrap").classList.remove("hidden");
+      } catch (err) {
+        showToast(err.message || "Could not process image.", "error");
+      }
+    });
+
+    document.getElementById("clear-new-photo-btn").addEventListener("click", () => {
+      pendingNewServerPhoto = "";
+      document.getElementById("new-server-photo-file").value = "";
+      document.getElementById("new-photo-file-label").textContent = "Portrait";
+      document.getElementById("new-server-preview-wrap").classList.add("hidden");
+    });
+
+    document.getElementById("add-server-btn").addEventListener("click", async () => {
+      const nameInput = document.getElementById("new-server-name");
+      const name = nameInput.value.trim();
+      if (!name) {
+        showToast("Enter a server name first.", "error");
+        return;
+      }
+      const roster = getNormalizedRoster();
+      if (roster.some((m) => normalizeName(m.name) === normalizeName(name))) {
+        showToast("Server is already on the roster.", "info");
+        return;
+      }
+      roster.push({ name, photo: pendingNewServerPhoto || "" });
+      configState.roster = roster;
+      nameInput.value = "";
+      pendingNewServerPhoto = "";
+      document.getElementById("new-server-photo-file").value = "";
+      document.getElementById("new-photo-file-label").textContent = "Portrait";
+      document.getElementById("new-server-preview-wrap").classList.add("hidden");
+      await persistConfig(`Added ${name} to the roster.`);
+    });
+
+    window.triggerRosterPhotoUpload = function(idx) {
+      photoUploadTargetIndex = idx;
+      const picker = document.getElementById("update-existing-photo-file");
+      if (picker) {
+        picker.value = "";
+        picker.click();
+      }
+    };
+
+    document.getElementById("update-existing-photo-file").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      const idx = photoUploadTargetIndex;
+      photoUploadTargetIndex = null;
+      if (!file || idx === null || idx === undefined) return;
+      const roster = getNormalizedRoster();
+      if (!roster[idx]) return;
+      try {
+        roster[idx].photo = await compressImageFileToDataUrl(file, 160, 0.65);
+        configState.roster = roster;
+        await persistConfig(`Updated portrait for ${roster[idx].name}.`);
+      } catch (err) {
+        showToast(err.message || "Could not compress image.", "error");
+      }
+    });
+
+    window.clearRosterPhoto = async function(idx) {
+      const roster = getNormalizedRoster();
+      if (!roster[idx]) return;
+      roster[idx].photo = "";
+      configState.roster = roster;
+      await persistConfig(`Removed portrait for ${roster[idx].name}.`);
+    };
+
+    window.removeRosterMember = async function(idx) {
+      const roster = getNormalizedRoster();
+      if (!roster[idx]) return;
+      const targetName = roster[idx].name;
+      const ok = await askConfirm("Remove Server?", `Remove "${targetName}" from the roster?`);
+      if (!ok) return;
+      roster.splice(idx, 1);
+      configState.roster = roster;
+      if (activeVoterName && normalizeName(activeVoterName) === normalizeName(targetName)) {
+        setSignedInVoter("");
+      }
+      await persistConfig(`Removed ${targetName}.`);
+    };
+
+    function readCategoryRow(idx) {
+      const cat = configState.categories[idx];
+      if (!cat) return false;
+      const iconEl = document.getElementById(`edit-cat-icon-${idx}`);
+      const titleEl = document.getElementById(`edit-cat-title-${idx}`);
+      const groupEl = document.getElementById(`edit-cat-group-${idx}`);
+      const descEl = document.getElementById(`edit-cat-desc-${idx}`);
+
+      const titleVal = titleEl ? titleEl.value.trim() : cat.title;
+      if (!titleVal) {
+        showToast("Category title cannot be empty.", "error");
+        if (titleEl) titleEl.focus();
+        return false;
+      }
+
+      cat.icon = (iconEl && iconEl.value.trim()) || cat.icon || "🏅";
+      cat.title = titleVal;
+      cat.group = (groupEl && groupEl.value === "fun") ? "fun" : "major";
+      cat.description = descEl ? descEl.value.trim() : (cat.description || "");
+      return true;
+    }
+
+    window.saveCategoryChanges = async function(idx) {
+      if (!readCategoryRow(idx)) return;
+      await persistConfig(`Saved "${configState.categories[idx].title}".`);
+    };
+
+    document.getElementById("save-all-categories-btn").addEventListener("click", async () => {
+      for (let i = 0; i < configState.categories.length; i++) {
+        if (!readCategoryRow(i)) return;
+      }
+      await persistConfig("All category changes saved!");
+    });
+
+    document.getElementById("add-category-btn").addEventListener("click", async () => {
+      const iconEl = document.getElementById("new-cat-icon");
+      const titleEl = document.getElementById("new-cat-title");
+      const groupEl = document.getElementById("new-cat-group");
+      const descEl = document.getElementById("new-cat-desc");
+      const title = titleEl.value.trim();
+      if (!title) {
+        showToast("Enter a category title.", "error");
+        return;
+      }
+      configState.categories.push({
+        id: "cat_" + Date.now(),
+        group: groupEl ? groupEl.value : "major",
+        title,
+        description: descEl.value.trim() || "Ministry of Altar Servers Christmas Recognition",
+        icon: (iconEl && iconEl.value.trim()) || "🏅",
+        nominees: []
+      });
+      titleEl.value = "";
+      descEl.value = "";
+      if (iconEl) iconEl.value = "🏅";
+      await persistConfig(`Added category "${title}".`);
+    });
+
+    document.getElementById("restore-default-cats-btn").addEventListener("click", async () => {
+      const ok = await askConfirm("Restore Default 21 Categories?", "Reset award categories back to the default 21 categories?");
+      if (!ok) return;
+      configState.categories = DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }));
+      await persistConfig("Restored default 21 categories.");
+    });
+
+    window.deleteCategory = async function(idx) {
+      const cat = configState.categories[idx];
+      if (!cat) return;
+      const ok = await askConfirm("Delete Category?", `Delete "${cat.title}"?`);
+      if (!ok) return;
+      configState.categories.splice(idx, 1);
+      await persistConfig("Category deleted.");
+    };
+
+    window.addNomineeToCat = async function(cIdx) {
+      const sel = document.getElementById(`add-nom-select-${cIdx}`);
+      const official = sel ? findOfficialRosterName(sel.value) : "";
+      if (!official) {
+        showToast("Pick an official roster server first.", "error");
+        return;
+      }
+      const cat = configState.categories[cIdx];
+      cat.nominees = cat.nominees || [];
+      if (!cat.nominees.some((n) => normalizeName(n) === normalizeName(official))) {
+        cat.nominees.push(official);
+        await persistConfig(`Added ${official} to ${cat.title} nominee pool.`);
+      }
+    };
+
+    window.removeNomineeFromCat = async function(cIdx, nIdx) {
+      const cat = configState.categories[cIdx];
+      if (!cat || !Array.isArray(cat.nominees)) return;
+      cat.nominees.splice(nIdx, 1);
+      await persistConfig("Updated nominee pool.");
+    };
+
+    window.deleteSingleBallot = async function(voterKey, voterName) {
+      const ok = await askConfirm("Reset Ballot?", `Reset submitted ballot for "${voterName}"?`);
+      if (!ok) return;
+      allBallots = allBallots.filter((b) => (b.voterKey || normalizeVoterKey(b.voterName)) !== voterKey);
+      saveLocalBallots();
+      syncBallotLockState();
+      if (isAdminUnlocked) renderAdminDashboard(true);
+      if (currentUser && db) {
+        try {
+          await deleteDoc(doc(db, "artifacts", appId, "public", "data", "altar_server_ballots", voterKey));
+        } catch (err) {
+          console.error("Firestore delete ballot error:", err);
+        }
+      }
+      showToast(`Reset ballot for ${voterName}.`, "info");
+    };
+
+    document.getElementById("reset-all-votes-btn").addEventListener("click", async () => {
+      const ok = await askConfirm("Reset ALL Ballots?", "Permanently clear all submitted ballots?");
+      if (!ok) return;
+      const prev = [...allBallots];
+      allBallots = [];
+      saveLocalBallots();
+      syncBallotLockState();
+      if (isAdminUnlocked) renderAdminDashboard(true);
+      if (currentUser && db) {
+        for (const b of prev) {
+          try {
+            const key = b.voterKey || normalizeVoterKey(b.voterName);
+            await deleteDoc(doc(db, "artifacts", appId, "public", "data", "altar_server_ballots", key));
+          } catch (err) {
+            console.error("Firestore reset error:", err);
+          }
+        }
+      }
+      showToast("All ballots reset.", "info");
+    });
+
+    // --- Export CSV, JSON & Winners Summary ---
+    function triggerDownload(content, filename, mimeType) {
+      const blob = new Blob([content], { type: mimeType });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    document.getElementById("export-csv-btn").addEventListener("click", () => {
+      const tallies = computeTallies();
+      const rows = [["Category Number", "Part", "Category Title", "Nominee Name", "Vote Count"]];
+      configState.categories.forEach((cat, idx) => {
+        const partLabel = cat.group === "fun" ? "Part II: Fun & Lighthearted" : "Part I: Major & Service";
+        const entries = Object.entries(tallies[cat.id] || {}).sort((a, b) => b[1] - a[1]);
+        if (entries.length === 0) {
+          rows.push([idx + 1, partLabel, cat.title, "", 0]);
+        } else {
+          entries.forEach(([nomName, count]) => {
+            rows.push([idx + 1, partLabel, cat.title, nomName, count]);
+          });
+        }
+      });
+      const csv = rows.map((r) => r.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(",")).join("\n");
+      triggerDownload(csv, "altar-servers-awards-2026-tallies.csv", "text/csv;charset=utf-8;");
+      showToast("Exported tallies CSV.", "success");
+    });
+
+    document.getElementById("export-json-btn").addEventListener("click", () => {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        ministryName: configState.ministryName,
+        eventTitle: configState.eventTitle,
+        rosterCount: getNormalizedRoster().length,
+        submittedBallotsCount: allBallots.length,
+        tallies: computeTallies(),
+        ballots: allBallots
+      };
+      triggerDownload(JSON.stringify(payload, null, 2), "altar-servers-awards-2026-data.json", "application/json;charset=utf-8;");
+      showToast("Exported election JSON.", "success");
+    });
+
+    document.getElementById("export-results-btn").addEventListener("click", () => {
+      const tallies = computeTallies();
+      const lines = [
+        `🎄 ${configState.ministryName}`,
+        `🏆 ${configState.eventTitle} — RESULTS SUMMARY`,
+        `Submitted Ballots: ${allBallots.length} / ${getNormalizedRoster().length} Servers`,
+        `==================================================`
+      ];
+      configState.categories.forEach((cat, idx) => {
+        const entries = Object.entries(tallies[cat.id] || {}).sort((a, b) => b[1] - a[1]);
+        lines.push(`\n${idx + 1}. ${cat.icon || "🏅"} ${cat.title}`);
+        if (entries.length === 0) {
+          lines.push("   • No votes recorded");
+        } else {
+          entries.forEach(([name, count], rank) => {
+            lines.push(`   ${rank === 0 ? "🏆 LEADER:" : "•"} ${name} (${count})`);
+          });
+        }
+      });
+
+      const ta = document.createElement("textarea");
+      ta.value = lines.join("\n");
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("Winners summary copied!", "success");
+      } catch (e) {
+        showToast("Unable to copy summary.", "error");
+      }
+      document.body.removeChild(ta);
+    });
+
+    // --- Boot & Optional Firebase Sync ---
+    function setStatusBadge(live, text) {
+      const dot = document.getElementById("connection-dot");
+      const label = document.getElementById("connection-status-text");
+      if (label) label.textContent = text;
+      if (dot) dot.style.background = live ? "#22C55E" : "#C89D3C";
+    }
+
+    async function initApp() {
+      loadLocalState();
+      rebuildPhotoCache();
+      applyBranding();
+      populateVoterDropdown("");
+      renderBallotCategories(true);
+      syncBallotLockState();
+      setStatusBadge(false, "Local & Session Ready");
+
+      try {
+        const rawConfig = typeof __firebase_config !== "undefined" ? __firebase_config : null;
+        if (!rawConfig) return;
+
+        const firebaseConfig = JSON.parse(rawConfig);
+        const app = initializeApp(firebaseConfig);
+        auth = getAuth(app);
+        db = getFirestore(app);
+
+        if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+          await signInWithCustomToken(auth, __initial_auth_token);
+        } else {
+          await signInAnonymously(auth);
+        }
+
+        onAuthStateChanged(auth, (user) => {
+          currentUser = user;
+          if (!user) return;
+          setStatusBadge(true, "Live Sync Connected");
+
+          const cfgRef = doc(db, "artifacts", appId, "public", "data", "altar_server_config", "main");
+          onSnapshot(cfgRef, (snap) => {
+            if (snap.exists()) {
+              const d = snap.data();
+              configState = {
+                ministryName: d.ministryName || DEFAULT_MINISTRY_NAME,
+                eventTitle: d.eventTitle || DEFAULT_EVENT_TITLE,
+                eventSubtitle: d.eventSubtitle || DEFAULT_EVENT_SUBTITLE,
+                adminPin: String(d.adminPin || DEFAULT_PIN),
+                roster: Array.isArray(d.roster) && d.roster.length > 0 ? d.roster : DEFAULT_ROSTER.map((r) => ({ ...r })),
+                categories: Array.isArray(d.categories) && d.categories.length > 0 ? d.categories : DEFAULT_CATEGORIES.map((c) => ({ ...c, nominees: [] }))
+              };
+              saveLocalConfig();
+              rebuildPhotoCache();
+              applyBranding();
+              populateVoterDropdown(document.getElementById("voter-jump-filter").value);
+              renderBallotCategories(false);
+              if (activeVoterName && !findOfficialRosterName(activeVoterName)) {
+                setSignedInVoter("");
+              } else {
+                syncBallotLockState();
+              }
+              if (isAdminUnlocked) renderAdminDashboard(false);
+            }
+          });
+
+          const ballotsCol = collection(db, "artifacts", appId, "public", "data", "altar_server_ballots");
+          onSnapshot(ballotsCol, (snapshot) => {
+            allBallots = snapshot.docs.map((docSnap) => ({ id: docSnap.id, ...docSnap.data() }));
+            saveLocalBallots();
+            syncBallotLockState();
+            if (isAdminUnlocked) renderAdminDashboard(false);
+          });
+        });
+      } catch (err) {
+        console.warn("Running in local/session mode:", err);
+        setStatusBadge(false, "Local & Session Ready");
+      }
+    }
+
+    initApp();
+  </script>
+</body>
+</html>
